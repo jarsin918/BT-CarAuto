@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Display Music Album Art on Android Head Units (No Hotspot) | BT CarAuto</title>
+<meta name="description" content="No album cover when playing Bluetooth music on your Android car stereo? Learn why it happens and how BT CarAuto syncs crisp album art, dynamic backgrounds, and controls over Bluetooth—without Wi-Fi hotspot, USB cable, or Android Auto.">
+<link rel="canonical" href="https://jarsin918.github.io/BT-CarAuto/guides/bluetooth-album-art-android-head-unit.html">
+<link rel="alternate" hreflang="en" href="https://jarsin918.github.io/BT-CarAuto/guides/bluetooth-album-art-android-head-unit.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://jarsin918.github.io/BT-CarAuto/guides/bluetooth-album-art-android-head-unit-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://jarsin918.github.io/BT-CarAuto/guides/bluetooth-album-art-android-head-unit.html">
+<meta property="og:site_name" content="BT CarAuto">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How to Display Music Album Art on Android Head Units (No Hotspot)">
+<meta property="og:description" content="Step-by-step guide to showing live Bluetooth music album art on compatible Android head units without turning on a Wi-Fi hotspot or using USB cables.">
+<meta property="og:url" content="https://jarsin918.github.io/BT-CarAuto/guides/bluetooth-album-art-android-head-unit.html">
+<meta property="og:image" content="https://jarsin918.github.io/BT-CarAuto/photos/art-gallery.webp">
+<meta property="article:published_time" content="2026-12-30">
+<meta property="article:modified_time" content="2026-12-30">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "@id": "https://jarsin918.github.io/BT-CarAuto/guides/bluetooth-album-art-android-head-unit.html#article",
+      "headline": "How to Display Music Album Art on Android Head Units (No Hotspot)",
+      "description": "No album cover when playing Bluetooth music on your Android car stereo? Learn why it happens and how BT CarAuto syncs crisp album art, dynamic backgrounds, and controls over Bluetooth—without Wi-Fi hotspot, USB cable, or Android Auto.",
+      "inLanguage": "en",
+      "datePublished": "2026-12-30",
+      "dateModified": "2026-12-30",
+      "author": {
+        "@type": "Person",
+        "name": "jarsin918",
+        "url": "https://github.com/jarsin918"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "BT CarAuto",
+        "url": "https://jarsin918.github.io/BT-CarAuto/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://jarsin918.github.io/BT-CarAuto/logo.webp"
+        }
+      },
+      "mainEntityOfPage": "https://jarsin918.github.io/BT-CarAuto/guides/bluetooth-album-art-android-head-unit.html",
+      "image": [
+        "https://jarsin918.github.io/BT-CarAuto/photos/art-gallery.webp",
+        "https://jarsin918.github.io/BT-CarAuto/photos/stock.webp",
+        "https://jarsin918.github.io/BT-CarAuto/photos/story-spp-debug.webp",
+        "https://jarsin918.github.io/BT-CarAuto/photos/art-jennie.webp",
+        "https://jarsin918.github.io/BT-CarAuto/photos/art-mayday.webp",
+        "https://jarsin918.github.io/BT-CarAuto/photos/art-amei.webp",
+        "https://jarsin918.github.io/BT-CarAuto/photos/art-dock-nav.webp",
+        "https://jarsin918.github.io/BT-CarAuto/photos/violet.webp"
+      ],
+      "about": {
+        "@type": "SoftwareApplication",
+        "@id": "https://jarsin918.github.io/BT-CarAuto/#app",
+        "name": "BT CarAuto",
+        "url": "https://jarsin918.github.io/BT-CarAuto/",
+        "operatingSystem": "Android 6.0+",
+        "applicationCategory": "MultimediaApplication",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "BT CarAuto",
+          "item": "https://jarsin918.github.io/BT-CarAuto/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "How to Display Music Album Art on Android Head Units (No Hotspot)",
+          "item": "https://jarsin918.github.io/BT-CarAuto/guides/bluetooth-album-art-android-head-unit.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do I display Bluetooth music album art on an Android head unit without a Wi-Fi hotspot?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Install BT CarAuto Phone on your Android phone and BT CarAuto Car on a compatible Android head unit (Android 6.0+, matching versions). Pair over Bluetooth, enable Notification Access on your phone, and run the built-in image transfer test. BT CarAuto compresses each cover (for example, 500 px JPEG around 22 KB) and sends it directly over Bluetooth data channels such as SPP—no Wi-Fi hotspot or USB cable needed."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why can I hear Bluetooth music in my car, but no album cover shows up?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Audio playback uses standard Bluetooth A2DP, which carries sound reliably even on older stereos. Album artwork, track info, and seek bars rely on separate metadata or data channels that older head unit firmware often strips or ignores. That is why Bluetooth audio can work perfectly while the screen stays blank or shows Unknown."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does the next song cover show a question mark (?) on my head unit?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Available previews depend on your phone's music player. Some streaming apps only expose the currently playing track in Android's media notification, so BT CarAuto cannot know the upcoming cover ahead of time and displays a question mark placeholder instead."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does BT CarAuto work with Spotify, YouTube Music, and other Android music apps?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "BT CarAuto reads standard Android media notifications on your phone, so any music app that shows song info and artwork in the phone's notification shade can sync to a compatible head unit. Skip, seek, and next-track preview support depend on what each player exposes."
+          }
+        }
+      ]
+    }
+  ]
+}</script>
+<link rel="icon" href="../logo.webp">
+<link rel="stylesheet" href="../style.css?v=geo3">
+<link rel="stylesheet" href="article.css?v=1">
+</head>
+<body>
+<header>
+  <a class="brand" href="../"><span><img src="../logo.webp" alt=""></span>BT CarAuto</a>
+  <nav>
+    <a href="../#download">Download</a>
+    <a href="https://github.com/jarsin918/BT-CarAuto">GitHub ↗</a>
+    <a href="bluetooth-album-art-android-head-unit-zh.html" id="lang" hreflang="zh-Hans">简体中文</a>
+  </nav>
+</header>
+
+<main class="article-wrap">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="../">BT CarAuto Home</a><span>/</span><span>Guide · Bluetooth Album Art (No Hotspot)</span>
+  </nav>
+
+  <article>
+    <header class="article-hero" style="display:block;height:auto;min-height:0">
+      <div class="eyebrow"><i></i> HOW-TO GUIDE &nbsp; / &nbsp; BLUETOOTH ARTWORK</div>
+      <h1>How to Display Music Album Art on Android Head Units (No Hotspot)</h1>
+      <div class="article-meta">
+        <span>By jarsin918 (Developer)</span>
+        <span>Updated Dec 30, 2026</span>
+        <span>Works without Android Auto · Wi-Fi optional</span>
+      </div>
+      <p class="article-lead">Playing music over Bluetooth from your phone to an Android car stereo is easy. Getting <strong>actual album covers</strong> to show up—without turning on a Wi-Fi hotspot every trip, plugging in a USB cable, or installing heavy streaming apps on a slow dash—is where most head units fail. Here is why that happens and how to fix it cleanly.</p>
+
+      <aside class="tldr" aria-label="Quick summary">
+        <div class="tldr-label">Quick Answer (TL;DR)</div>
+        <p>Standard Bluetooth audio (A2DP) carries sound, not high-res artwork. To display live music album art on a compatible Android head unit <strong>without a Wi-Fi hotspot</strong>, install <a class="inline" href="../">BT CarAuto</a> on both your Android phone and head unit (Android 6.0+, matching versions), pair over Bluetooth, allow Notification Access on your phone, and run the built-in <strong>image transfer test</strong>. Each album cover is compressed to a lightweight JPEG (~22 KB at 500 px) and sent over Bluetooth data channels while your normal Bluetooth sound stays untouched.</p>
+      </aside>
+
+      <figure class="hero-figure">
+        <img src="../photos/art-gallery.webp" width="1400" height="1050" alt="Three floating album covers displayed over a rain-bokeh background on an Android head unit using BT CarAuto over Bluetooth without hotspot">
+        <figcaption>Live album covers synced directly from a phone over Bluetooth—floating cover gallery with dynamic rain-bokeh backdrop, zero hotspot required.</figcaption>
+      </figure>
+
+      <nav class="toc" aria-label="Table of contents">
+        <strong>In this guide</strong>
+        <ol>
+          <li><a href="#why-missing">Why Bluetooth plays audio with no album art</a></li>
+          <li><a href="#how-it-works">How cover sync works without a Wi-Fi hotspot</a></li>
+          <li><a href="#styles">Dynamic color &amp; real-car examples</a></li>
+          <li><a href="#setup">Step-by-step setup (5 minutes)</a></li>
+          <li><a href="#troubleshooting">Troubleshooting common issues</a></li>
+          <li><a href="#compatibility">Compatibility check &amp; honest limits</a></li>
+          <li><a href="#download">Download &amp; related guide</a></li>
+          <li><a href="#faq">Quick FAQ</a></li>
+        </ol>
+      </nav>
+    </header>
+
+    <div class="article-body">
+      <section id="why-missing">
+        <h2>1. Why Bluetooth plays music with NO album art</h2>
+        <p>Almost every aftermarket Android head unit can pair with your phone and play music right away. Yet the screen often looks like this—a generic spinning vinyl icon and blank track fields:</p>
+
+        <figure>
+          <img src="../photos/stock.webp" width="1504" height="1128" loading="lazy" alt="Stock Android head unit Bluetooth player showing a dark spinning disc with Unknown title, artist, and album and no cover art">
+          <figcaption><strong>Typical stock Bluetooth player:</strong> sound works fine, while title, artist, and album all display “Unknown” with no artwork.</figcaption>
+        </figure>
+
+        <p>That happens because Bluetooth handles <strong>sound</strong> and <strong>track artwork</strong> completely differently:</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>What you see / hear</th>
+                <th>How it travels</th>
+                <th>Why it fails on older head units</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Music audio</strong></td>
+                <td>Standard Bluetooth A2DP</td>
+                <td>Universally supported, so audio almost always works.</td>
+              </tr>
+              <tr>
+                <td><strong>Album art &amp; rich controls</strong></td>
+                <td>AVRCP Cover Art (often missing) or Wi-Fi projection</td>
+                <td>Older Android 8.1 / Topway / T3 firmware frequently ignores cover art over AVRCP, forcing users toward USB Android Auto or a phone hotspot.</td>
+              </tr>
+              <tr>
+                <td><strong>BT CarAuto cover sync</strong></td>
+                <td>Bluetooth data channel (SPP / compatible vendor channel)</td>
+                <td>Sends compressed JPEG artwork directly to the Car app—keeping native audio intact and leaving Wi-Fi/hotspot off.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="how-it-works">
+        <h2>2. How album art sync works without a Wi-Fi hotspot</h2>
+        <p>Instead of streaming your phone’s entire screen over Wi-Fi (which heats up your phone and drains battery), <a class="inline" href="../">BT CarAuto</a> uses a tiny two-app relay over Bluetooth:</p>
+        <ol>
+          <li><strong>Keep your usual music app on your phone:</strong> Spotify, YouTube Music, or any player that shows a media notification with artwork.</li>
+          <li><strong>Phone app reads the media notification:</strong> it grabs the track title, artist, progress state, and album cover (plus optional Google Maps / Waze turn prompts).</li>
+          <li><strong>Smart JPEG compression over Bluetooth:</strong> the cover is resized and sent over a Bluetooth data link (such as SPP or supported vendor channels). In real-car testing, a crisp <strong>500 px JPEG cover is just ~22 KB</strong>.</li>
+          <li><strong>Car app renders the dashboard:</strong> the head unit draws the artwork, extracts matching theme colors asynchronously, and sends play/pause/skip commands back to your phone.</li>
+        </ol>
+
+        <figure class="compact">
+          <img src="../photos/story-spp-debug.webp" width="1200" height="313" loading="lazy" alt="Diagnostic log from a real Android 8.1 head unit confirming SPP OK, 500px JPEG cover transferred in 22138 bytes">
+          <figcaption>Real diagnostic readout from an Android 8.1 (SDK 27) head unit with 347 MB free RAM: <strong>SPP OK · 500px / 22,138 bytes (~22 KB)</strong> received over Bluetooth without Wi-Fi.</figcaption>
+        </figure>
+
+        <div class="callout">
+          <p><strong>Good to know:</strong> You only need Wi-Fi or a hotspot if you switch on optional <strong>wireless screen mirroring</strong> (to view a full interactive map or watch video while parked). Everyday album art, playback controls, and turn prompts stay strictly on Bluetooth.</p>
+        </div>
+      </section>
+
+      <section id="styles">
+        <h2>3. Real-car examples: one player, mood-matched to every song</h2>
+        <p>Once the cover arrives on the dash, BT CarAuto automatically samples the artwork’s dominant colors so the background and progress bar adapt to whatever you are playing—captured directly in-car over Bluetooth on the same Android 8.1 head unit:</p>
+
+        <div class="fig-grid">
+          <figure>
+            <img src="../photos/art-jennie.webp" width="1400" height="1050" loading="lazy" alt="BT CarAuto displaying crimson color-matched album art for like JENNIE on an Android head unit at night">
+            <figcaption><strong>Crimson glow:</strong> <em>like JENNIE</em> (JENNIE)—vivid red/magenta gradient pulled automatically from the cover.</figcaption>
+          </figure>
+          <figure>
+            <img src="../photos/art-mayday.webp" width="1400" height="1050" loading="lazy" alt="BT CarAuto displaying deep blue album art and matching gradient for Mayday on an Android head unit">
+            <figcaption><strong>Deep blue mood:</strong> edge-blended album art with matching blue backdrop and clean white playback controls.</figcaption>
+          </figure>
+        </div>
+
+        <div class="fig-grid">
+          <figure>
+            <img src="../photos/art-amei.webp" width="1400" height="1050" loading="lazy" alt="BT CarAuto displaying warm beige gradient and waveform progress bar matching classic album art on an Android head unit">
+            <figcaption><strong>Warm classic tone:</strong> waveform progress bar and soft sand-gold background extracted directly from the album sleeve.</figcaption>
+          </figure>
+          <figure>
+            <img src="../photos/art-dock-nav.webp" width="1400" height="1050" loading="lazy" alt="BT CarAuto bottom dock layout showing pink album art, waveform progress bar, and Google Maps 250m left turn prompt">
+            <figcaption><strong>Artwork + turn prompt in the dock:</strong> switch to the bottom dock layout and keep a compact <code>Google Maps · 250 m turn left</code> bar below the music card.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="setup">
+        <h2>4. Step-by-step setup (no hotspot, no cable)</h2>
+        <ol>
+          <li><strong>Park first and install both APKs:</strong> install <code>BT-CarAuto-Phone</code> on your Android phone and <code>BT-CarAuto-Car</code> on your Android head unit. Use the exact same version (v4.8.3) on both devices.</li>
+          <li><strong>Pair via system Bluetooth:</strong> connect your phone and car stereo in Android’s Bluetooth settings just like normal, then pick the paired device inside BT CarAuto.</li>
+          <li><strong>Allow Notification Access on the phone:</strong> follow the setup prompt so the Phone app can read active track artwork, playback controls, and Google Maps/Waze turn prompts.</li>
+          <li><strong>Run the built-in Image Transfer Test:</strong> confirm your head unit actually allows Bluetooth data transfer between apps.</li>
+          <li><strong>Play a song that shows artwork on your phone:</strong> check that the cover, title, and pause/skip buttons appear on the dash. Leave your hotspot off and keep using your phone’s mobile data.</li>
+        </ol>
+
+        <div class="callout warn">
+          <p><strong>Android 13+ “Restricted setting” tip:</strong> If Android blocks Notification Access for sideloaded APKs, only continue if you downloaded from the official <a class="inline" href="https://github.com/jarsin918/BT-CarAuto/releases/tag/v4.8.3">GitHub Releases page</a>. Open <em>Settings → Apps → BT CarAuto (Phone) → ⋮ → Allow restricted settings</em>, then return to setup. See <a class="inline" href="https://support.google.com/android/answer/12623953">Android Help ↗</a>.</p>
+        </div>
+      </section>
+
+      <section id="troubleshooting">
+        <h2>5. Troubleshooting: why album art might still be missing</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Symptom</th>
+                <th>Most likely cause</th>
+                <th>Fix</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Music plays, but zero artwork appears</strong></td>
+                <td>Head unit blocks app Bluetooth data, versions mismatch, or Notification Access is off</td>
+                <td>Verify both apps are v4.8.3, enable Notification Access, and run the <strong>image transfer test</strong>. Test a song that visibly shows artwork in your phone’s notification bar.</td>
+              </tr>
+              <tr>
+                <td><strong>Next track shows a question mark (?)</strong></td>
+                <td>Your music app only publishes the current track in Android’s notification</td>
+                <td>Normal limitation on some streaming apps. When the player exposes upcoming track art, the preview fills in automatically.</td>
+              </tr>
+              <tr>
+                <td><strong>Cover stops updating when phone screen locks</strong></td>
+                <td>Phone battery saver pauses BT CarAuto in the background</td>
+                <td>Unlock and reopen the Phone app to confirm sync resumes, then relax battery/background restrictions for BT CarAuto (Phone).</td>
+              </tr>
+              <tr>
+                <td><strong>No skip or seek bar on the dash</strong></td>
+                <td>The active music player doesn’t expose those actions in its media notification</td>
+                <td>Check the phone’s own notification shade; BT CarAuto mirrors whatever controls the player makes available.</td>
+              </tr>
+              <tr>
+                <td><strong>Rapid skipping used to show the wrong cover</strong></td>
+                <td>Late image frames arriving after the next song started</td>
+                <td>Modern BT CarAuto builds track song identity and discard late artwork automatically so old covers won’t overwrite new tracks.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <figure>
+          <img src="../photos/violet.webp" width="1504" height="1128" loading="lazy" alt="BT CarAuto 3D violet cover layout showing current album art in the center and a question mark placeholder for the unavailable next track preview">
+          <figcaption><strong>Example of the “?” placeholder:</strong> when a streaming app only shares the current song (and not the upcoming queue), BT CarAuto shows the active cover cleanly and places a <code>?</code> card on the right.</figcaption>
+        </figure>
+      </section>
+
+      <section id="compatibility">
+        <h2>6. Compatibility check &amp; honest limitations</h2>
+        <ul>
+          <li><strong>Android 6.0+ &amp; APK install required:</strong> both devices must run Android 6.0 or later and allow APK installs. Factory displays locked to Android Auto only are unsupported.</li>
+          <li><strong>Bluetooth audio ≠ Bluetooth data:</strong> some head unit firmwares allow A2DP sound while blocking SPP/vendor data sockets for third-party apps. Running the built-in image transfer test gives you an instant yes/no answer.</li>
+          <li><strong>Works on 1 GB RAM head units:</strong> everyday Bluetooth cover sync keeps heavy streaming apps on your phone. Read the full real-car test log in <a class="inline" href="1gb-ram-android-head-unit.html">How I Upgraded My Old 1GB RAM Android Head Unit for Free →</a>.</li>
+          <li><strong>Full-screen mirroring needs Wi-Fi:</strong> Bluetooth handles covers, controls, and turn prompts. Full live maps or parked video mirroring require a shared Wi-Fi network or hotspot plus H.264 encode/decode support.</li>
+        </ul>
+      </section>
+
+      <section id="download">
+        <div class="cta-box">
+          <div class="eyebrow">FREE &nbsp; / &nbsp; V4.8.3</div>
+          <h2>Bring real album art to your dash—over Bluetooth</h2>
+          <p>Download both matching APKs (Phone for your Android phone, Car for your Android head unit). Pair over Bluetooth, turn off your hotspot, and run the image transfer test.</p>
+          <div class="cta-actions">
+            <a class="cta" href="../#download">Download both APKs ↓</a>
+            <a class="cta-secondary" href="1gb-ram-android-head-unit.html">Read the 1 GB RAM upgrade story</a>
+            <a class="cta-secondary" href="https://github.com/jarsin918/BT-CarAuto/issues">Report your head unit ↗</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="faq" class="article-faq">
+        <h2>Quick FAQ</h2>
+        <details>
+          <summary>How do I display Bluetooth music album art on an Android head unit without a Wi-Fi hotspot?</summary>
+          <p>Install BT CarAuto Phone on your Android phone and BT CarAuto Car on a compatible Android head unit (Android 6.0+, matching versions). Pair over Bluetooth, enable Notification Access on your phone, and run the built-in image transfer test. Covers are compressed (~22 KB at 500 px) and sent over Bluetooth data channels such as SPP—no Wi-Fi hotspot needed.</p>
+        </details>
+        <details>
+          <summary>Why can I hear Bluetooth music in my car, but no album cover shows up?</summary>
+          <p>Audio playback uses Bluetooth A2DP, which carries sound reliably even on older stereos. Album artwork relies on separate metadata or data channels that older head unit firmware often ignores or disables.</p>
+        </details>
+        <details>
+          <summary>Why does the next song cover show a question mark (?)?</summary>
+          <p>Some music apps only share the currently playing track in Android’s media notification. When upcoming track artwork isn’t exposed, BT CarAuto shows a <code>?</code> placeholder instead.</p>
+        </details>
+        <details>
+          <summary>Does BT CarAuto work with Spotify, YouTube Music, and other music apps?</summary>
+          <p>Yes—any Android music player that displays track info and album artwork in the phone’s notification shade can sync to a compatible head unit. Controls like seek and next-track preview depend on what each player exposes.</p>
+        </details>
+      </section>
+    </div>
+  </article>
+</main>
+
+<footer class="article-footer">
+  <span>BT CarAuto &nbsp; · &nbsp; v4.8.3</span>
+  <nav>
+    <a href="../">English Home</a>
+    <a href="../zh.html">中文首页</a>
+    <a href="1gb-ram-android-head-unit.html">1 GB RAM Guide</a>
+    <a href="bluetooth-album-art-android-head-unit-zh.html">本文中文版</a>
+  </nav>
+</footer>
+</body></html>

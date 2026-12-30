@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>如何在安卓车机显示音乐专辑封面（无需热点）| BT CarAuto</title>
+<meta name="description" content="安卓车机蓝牙放歌有声音却没有专辑封面？本文讲清原因，并实拍演示如何用 BT CarAuto 通过蓝牙同步高清专辑封面、动态配色与播放控制——不用开热点、不插 USB 线、无需 Android Auto。">
+<link rel="canonical" href="https://jarsin918.github.io/BT-CarAuto/guides/bluetooth-album-art-android-head-unit-zh.html">
+<link rel="alternate" hreflang="en" href="https://jarsin918.github.io/BT-CarAuto/guides/bluetooth-album-art-android-head-unit.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://jarsin918.github.io/BT-CarAuto/guides/bluetooth-album-art-android-head-unit-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://jarsin918.github.io/BT-CarAuto/guides/bluetooth-album-art-android-head-unit.html">
+<meta property="og:site_name" content="BT CarAuto">
+<meta property="og:type" content="article">
+<meta property="og:title" content="如何在安卓车机显示音乐专辑封面（无需热点）">
+<meta property="og:description" content="不用开 Wi-Fi 热点、不插 USB 线，教你在兼容的安卓车机上通过蓝牙同步实时音乐专辑封面、动态背景色和导航提示。附常见问题排查表。">
+<meta property="og:url" content="https://jarsin918.github.io/BT-CarAuto/guides/bluetooth-album-art-android-head-unit-zh.html">
+<meta property="og:image" content="https://jarsin918.github.io/BT-CarAuto/photos/art-gallery.webp">
+<meta property="article:published_time" content="2026-12-30">
+<meta property="article:modified_time" content="2026-12-30">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "@id": "https://jarsin918.github.io/BT-CarAuto/guides/bluetooth-album-art-android-head-unit-zh.html#article",
+      "headline": "如何在安卓车机显示音乐专辑封面（无需热点）",
+      "description": "安卓车机蓝牙放歌有声音却没有专辑封面？本文讲清原因，并实拍演示如何用 BT CarAuto 通过蓝牙同步高清专辑封面、动态配色与播放控制——不用开热点、不插 USB 线、无需 Android Auto。",
+      "inLanguage": "zh-Hans",
+      "datePublished": "2026-12-30",
+      "dateModified": "2026-12-30",
+      "author": {
+        "@type": "Person",
+        "name": "jarsin918",
+        "url": "https://github.com/jarsin918"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "BT CarAuto",
+        "url": "https://jarsin918.github.io/BT-CarAuto/zh.html",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://jarsin918.github.io/BT-CarAuto/logo.webp"
+        }
+      },
+      "mainEntityOfPage": "https://jarsin918.github.io/BT-CarAuto/guides/bluetooth-album-art-android-head-unit-zh.html",
+      "image": [
+        "https://jarsin918.github.io/BT-CarAuto/photos/art-gallery.webp",
+        "https://jarsin918.github.io/BT-CarAuto/photos/stock.webp",
+        "https://jarsin918.github.io/BT-CarAuto/photos/story-spp-debug.webp",
+        "https://jarsin918.github.io/BT-CarAuto/photos/art-jennie.webp",
+        "https://jarsin918.github.io/BT-CarAuto/photos/art-mayday.webp",
+        "https://jarsin918.github.io/BT-CarAuto/photos/art-amei.webp",
+        "https://jarsin918.github.io/BT-CarAuto/photos/art-dock-nav.webp",
+        "https://jarsin918.github.io/BT-CarAuto/photos/violet.webp"
+      ],
+      "about": {
+        "@type": "SoftwareApplication",
+        "@id": "https://jarsin918.github.io/BT-CarAuto/zh.html#app",
+        "name": "BT CarAuto",
+        "url": "https://jarsin918.github.io/BT-CarAuto/zh.html",
+        "operatingSystem": "Android 6.0+",
+        "applicationCategory": "MultimediaApplication",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "BT CarAuto",
+          "item": "https://jarsin918.github.io/BT-CarAuto/zh.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "如何在安卓车机显示音乐专辑封面（无需热点）",
+          "item": "https://jarsin918.github.io/BT-CarAuto/guides/bluetooth-album-art-android-head-unit-zh.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "不用开 Wi-Fi 热点，怎么在安卓车机上显示蓝牙音乐专辑封面？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "在 Android 手机安装 BT CarAuto 手机端、在兼容的 Android 车机安装车机端（均为 Android 6.0+，版本一致）。通过系统蓝牙配对后，在手机上允许通知访问并运行内置「双端传图测试」。应用会把封面压缩成轻量 JPEG（例如 500 px 约 22 KB）通过 SPP 等蓝牙数据通道直接发到车机，日常无需热点或 USB 线。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "为什么车机能通过蓝牙听到音乐，却没有显示专辑封面？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "蓝牙听歌走的是标准 A2DP 音频协议，几乎所有车机都支持。专辑封面和完整曲目控制需要额外的元信息或数据通道，老旧安卓车机固件往往会忽略或未实现这部分支持，所以才会出现声音正常但屏幕空白或显示「未知」。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "为什么下一首的专辑封面位置显示问号（?）？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "下一首预览取决于手机音乐 App 是否在系统通知栏中公开待播歌曲信息。如果某款 App 只提供当前正在播放的歌曲，BT CarAuto 无法提前获知下一首封面，就会显示问号占位符。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "BT CarAuto 支持 Spotify、YouTube Music 等音乐 App 吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "支持。BT CarAuto 读取的是手机标准媒体通知栏，只要音乐 App 在通知栏里显示歌名与专辑封面，就能同步到兼容的安卓车机。切歌、拖动进度条和下一首预览能力则取决于对应播放器自身开放的接口。"
+          }
+        }
+      ]
+    }
+  ]
+}</script>
+<link rel="icon" href="../logo.webp">
+<link rel="stylesheet" href="../style.css?v=geo3">
+<link rel="stylesheet" href="article.css?v=1">
+</head>
+<body>
+<header>
+  <a class="brand" href="../zh.html"><span><img src="../logo.webp" alt=""></span>BT CarAuto</a>
+  <nav>
+    <a href="../zh.html#download">下载 APK</a>
+    <a href="https://github.com/jarsin918/BT-CarAuto">GitHub ↗</a>
+    <a href="bluetooth-album-art-android-head-unit.html" id="lang" hreflang="en">English</a>
+  </nav>
+</header>
+
+<main class="article-wrap">
+  <nav class="breadcrumb" aria-label="面包屑导航">
+    <a href="../zh.html">BT CarAuto 首页</a><span>/</span><span>教程 · 安卓车机显示专辑封面（免热点）</span>
+  </nav>
+
+  <article>
+    <header class="article-hero" style="display:block;height:auto;min-height:0">
+      <div class="eyebrow"><i></i> 使用教程 &nbsp; / &nbsp; 蓝牙专辑封面</div>
+      <h1>如何在安卓车机显示音乐专辑封面（无需热点）</h1>
+      <div class="article-meta">
+        <span>作者：jarsin918（开发者）</span>
+        <span>更新于 2026-12-30</span>
+        <span>无需 Android Auto · 日常免 Wi-Fi / 热点</span>
+      </div>
+      <p class="article-lead">手机连蓝牙放歌很简单，但想让老安卓车机<strong>实时显示专辑封面</strong>——还不用每次上车开热点、不插 USB 线、不在低配车机上硬装完整版音乐软件——大多数原车播放器都做不到。这篇文章讲清原因，并展示不用热点的完整做法。</p>
+
+      <aside class="tldr" aria-label="核心结论">
+        <div class="tldr-label">结论先行（TL;DR）</div>
+        <p>标准蓝牙音频（A2DP）只负责传声音，不负责传高清专辑封面。想在兼容的安卓车机上<strong>不用开热点</strong>就显示实时封面，只需在手机和车机分别安装同版本的免费 <a class="inline" href="../zh.html">BT CarAuto</a>（Android 6.0+），蓝牙配对后在手机开启「通知访问」，再运行内置的<strong>「双端传图测试」</strong>即可。每张封面压缩成约 22 KB 的轻量 JPEG 走蓝牙数据通道传输，原车蓝牙音质完全不受影响。</p>
+      </aside>
+
+      <figure class="hero-figure">
+        <img src="../photos/art-gallery.webp" width="1400" height="1050" alt="BT CarAuto 在安卓车机上通过蓝牙显示三张悬浮专辑封面与雨夜光斑背景，无需热点">
+        <figcaption>无需开热点：手机蓝牙直传的三张专辑封面画廊，搭配雨夜散景背景实拍效果。</figcaption>
+      </figure>
+
+      <nav class="toc" aria-label="目录">
+        <strong>本文目录</strong>
+        <ol>
+          <li><a href="#why-missing">为什么蓝牙能听歌，却不显示封面？</a></li>
+          <li><a href="#how-it-works">不用开热点，封面是怎么传过去的？</a></li>
+          <li><a href="#styles">实车效果：每首歌自动换配色</a></li>
+          <li><a href="#setup">5 分钟安装与配对步骤</a></li>
+          <li><a href="#troubleshooting">常见问题排查表</a></li>
+          <li><a href="#compatibility">兼容性与坦诚说明</a></li>
+          <li><a href="#download">免费下载与相关文章</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ol>
+      </nav>
+    </header>
+
+    <div class="article-body">
+      <section id="why-missing">
+        <h2>1. 为什么蓝牙能听歌，却不显示专辑封面？</h2>
+        <p>几乎所有安卓车机配对蓝牙后都能正常出声，但打开原车蓝牙音乐界面，往往只有一张转圈唱片和空荡荡的「未知」文字：</p>
+
+        <figure>
+          <img src="../photos/stock.webp" width="1504" height="1128" loading="lazy" alt="原车蓝牙播放器界面：只有黑色唱片图标和三行未知，没有专辑封面">
+          <figcaption><strong>常见原车蓝牙播放器：</strong>声音没问题，但标题、歌手和专辑全部显示「未知」，没有任何封面。</figcaption>
+        </figure>
+
+        <p>原因在于蓝牙传输<strong>声音</strong>和<strong>封面信息</strong>走的是两条不同的路：</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>功能</th>
+                <th>传输方式</th>
+                <th>为什么老车机经常没有</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>蓝牙音乐声音</strong></td>
+                <td>标准蓝牙 A2DP</td>
+                <td>所有车机基本都支持，所以能出声很正常。</td>
+              </tr>
+              <tr>
+                <td><strong>专辑封面与播放控制</strong></td>
+                <td>AVRCP 封面协议 或 Wi-Fi 投屏</td>
+                <td>很多 Android 8.1 / Topway / T3 老固件未支持或忽略了 AVRCP 封面，逼着用户改用有线 Android Auto 或开手机热点。</td>
+              </tr>
+              <tr>
+                <td><strong>BT CarAuto 封面同步</strong></td>
+                <td>蓝牙数据通道（SPP / 兼容车机蓝牙接口）</td>
+                <td>直接把压缩后的 JPEG 封面推给车机端显示，保住原车声音，同时完全不用开热点。</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="how-it-works">
+        <h2>2. 不用开热点，封面是怎么传过去的？</h2>
+        <p>传统投屏方案必须一直连着 Wi-Fi 或手机热点，导致手机发烫掉电。<a class="inline" href="../zh.html">BT CarAuto</a> 换了一种更轻量的双端协同方式，日常全程只走蓝牙：</p>
+        <ol>
+          <li><strong>继续用手机里熟悉的音乐 App：</strong>Spotify、YouTube Music 等只要能在通知栏显示封面的播放器都可以。</li>
+          <li><strong>手机端读取媒体通知：</strong>获取歌名、歌手、进度和专辑封面（同时支持可选的 Google Maps / Waze 转向提示）。</li>
+          <li><strong>轻量压缩后走蓝牙直传：</strong>通过 SPP 等蓝牙数据通道发送 JPEG 小图。实车测试中，一张清晰的 <strong>500 px 封面仅约 22 KB</strong>。</li>
+          <li><strong>车机端渲染与反向控制：</strong>显示封面、异步提取封面主色调作为背景，并把暂停、上一首、下一首指令传回手机。</li>
+        </ol>
+
+        <figure class="compact">
+          <img src="../photos/story-spp-debug.webp" width="1200" height="313" loading="lazy" alt="实车调试日志确认 Android 8.1 车机通过蓝牙 SPP 收到 500px、22138 字节的专辑封面">
+          <figcaption>Android 8.1（SDK 27）老车机实测日志：剩余可用内存仅 347 MB 时，蓝牙 SPP 成功接收 <strong>500 px / 22,138 字节（约 22 KB）</strong>封面。</figcaption>
+        </figure>
+
+        <div class="callout">
+          <p><strong>温馨提示：</strong>只有当你主动开启<strong>无线投屏</strong>（看完整实时地图或停车看视频）时，才需要两端连接同一 Wi-Fi 或热点。日常听歌看封面、切歌和查看导航转向提示，全靠蓝牙即可。</p>
+        </div>
+      </section>
+
+      <section id="styles">
+        <h2>3. 实车效果：每首歌自动换一种氛围</h2>
+        <p>封面到达车机后，BT CarAuto 会自动根据专辑封面的颜色调整背景渐变与进度条配色。以下均为同一台 Android 8.1 车机在蓝牙免热点状态下的实拍：</p>
+
+        <div class="fig-grid">
+          <figure>
+            <img src="../photos/art-jennie.webp" width="1400" height="1050" loading="lazy" alt="BT CarAuto 夜间实拍：like JENNIE 绯红配色背景与大幅专辑封面">
+            <figcaption><strong>绯红氛围：</strong>《like JENNIE》（JENNIE），背景跟随封面自动染成玫红色。</figcaption>
+          </figure>
+          <figure>
+            <img src="../photos/art-mayday.webp" width="1400" height="1050" loading="lazy" alt="BT CarAuto 夜间实拍：五月天《刻在我心底的名字》蓝色边缘融合封面">
+            <figcaption><strong>深蓝氛围：</strong>封面边缘自然融入深蓝背景，大字号标题与按键夜间清晰不刺眼。</figcaption>
+          </figure>
+        </div>
+
+        <div class="fig-grid">
+          <figure>
+            <img src="../photos/art-amei.webp" width="1400" height="1050" loading="lazy" alt="BT CarAuto 夜间实拍：张惠妹《三天三夜》暖色渐变与波浪进度条">
+            <figcaption><strong>暖金质感：</strong>波形进度条搭配从复古唱片封面提取的暖金色背景。</figcaption>
+          </figure>
+          <figure>
+            <img src="../photos/art-dock-nav.webp" width="1400" height="1050" loading="lazy" alt="BT CarAuto 底栏布局实拍：S.H.E 专辑封面搭配底部 Google Maps 250 米向左转提示">
+            <figcaption><strong>底栏导航提示：</strong>切到底栏布局时，播放卡下方会精简显示 <code>Google Maps · 250 米 向左转</code>。</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="setup">
+        <h2>4. 5 分钟安装与配对步骤</h2>
+        <ol>
+          <li><strong>停好车，安装两个对应的 APK：</strong>手机装 <code>BT-CarAuto-Phone</code>，车机装 <code>BT-CarAuto-Car</code>，两端版本必须一致（目前为 v4.8.3）。</li>
+          <li><strong>在系统蓝牙设置中配对：</strong>按平时方式配对手机和车机，然后打开 BT CarAuto 选择已配对设备。</li>
+          <li><strong>开启手机端「通知访问」：</strong>按首次设置向导授权，用于同步歌曲信息、封面和导航提示。</li>
+          <li><strong>运行内置「双端传图测试」：</strong>立刻确认你的车机固件是否允许蓝牙传输图片数据。</li>
+          <li><strong>播放一首通知栏有封面的歌：</strong>检查车机画面与切歌键。放心关掉热点，手机继续用自己的流量听歌导航就好。</li>
+        </ol>
+
+        <div class="callout warn">
+          <p><strong>Android 13+「受限设置」提示：</strong>如果系统拦截了侧载应用的通知访问权限，请先确认安装包来自官方 <a class="inline" href="https://github.com/jarsin918/BT-CarAuto/releases/tag/v4.8.3">GitHub 发布页</a>，再前往「设置 → 应用 → BT CarAuto 手机端 → 右上角 ⋮ → 允许受限设置」，返回向导即可开启。参考 <a class="inline" href="https://support.google.com/android/answer/12623953">Android 官方说明 ↗</a>。</p>
+        </div>
+      </section>
+
+      <section id="troubleshooting">
+        <h2>5. 常见问题排查表（没封面怎么办？）</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>遇到的现象</th>
+                <th>最常见原因</th>
+                <th>解决方法</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>能听歌，但一直没有专辑封面</strong></td>
+                <td>车机拦截蓝牙数据、两端版本不一致，或未开通知访问</td>
+                <td>确认两端都是 v4.8.3、已允许通知访问，并运行<strong>双端传图测试</strong>；同时换一首手机通知栏本身有封面的歌测试。</td>
+              </tr>
+              <tr>
+                <td><strong>下一首封面位置显示问号（?）</strong></td>
+                <td>手机播放器只公开了当前歌曲的信息</td>
+                <td>属于正常限制。只要音乐 App 提供了下一首预览信息，右侧封面就会自动显示。</td>
+              </tr>
+              <tr>
+                <td><strong>手机锁屏后画面不再更新</strong></td>
+                <td>手机省电策略限制了后台运行</td>
+                <td>解锁手机重新打开 BT CarAuto 看是否恢复；如恢复，请适当放宽手机端的电池/后台限制。</td>
+              </tr>
+              <tr>
+                <td><strong>车机上不能拖动进度或切歌</strong></td>
+                <td>对应音乐 App 在通知栏里没有开放这些操作</td>
+                <td>检查手机通知栏是否带进度条/切歌键，车机端只能调用播放器公开的控制接口。</td>
+              </tr>
+              <tr>
+                <td><strong>快速切歌时旧封面盖住新歌</strong></td>
+                <td>上一首的迟到图片晚到了</td>
+                <td>当前版本会校验歌曲身份并自动丢弃迟到的旧图，不会覆盖新歌。</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <figure>
+          <img src="../photos/violet.webp" width="1504" height="1128" loading="lazy" alt="BT CarAuto 立体紫色封面布局实拍，中间为当前封面，右侧显示问号占位符">
+          <figcaption><strong>「?」占位符示例：</strong>当播放器的通知栏只提供当前歌曲时，BT CarAuto 会正常展示当前封面，右侧未公开的下一首则显示为 <code>?</code>。</figcaption>
+        </figure>
+      </section>
+
+      <section id="compatibility">
+        <h2>6. 兼容性与坦诚说明</h2>
+        <ul>
+          <li><strong>需要 Android 6.0+ 且允许安装 APK：</strong>封闭原厂屏（仅支持 Android Auto、不能装 APK）无法使用。</li>
+          <li><strong>能蓝牙听歌 ≠ 能传封面数据：</strong>部分车机固件允许音频但不开放第三方蓝牙数据通道。配对后跑一次「双端传图测试」就能马上知道结果。</li>
+          <li><strong>1 GB 老车机同样适用：</strong>因为音乐 App 继续跑在手机上，低配车机负担很小。可以查看我的实车改造记录：<a class="inline" href="1gb-ram-android-head-unit-zh.html">如何拯救只有 1GB RAM 的老安卓车机 →</a></li>
+          <li><strong>完整地图与视频投屏仍需 Wi-Fi：</strong>蓝牙负责封面、控制与转向提示；无线投屏看全图或视频需同一 Wi-Fi / 热点并支持 H.264 编解码。</li>
+        </ul>
+      </section>
+
+      <section id="download">
+        <div class="cta-box">
+          <div class="eyebrow">免费下载 &nbsp; / &nbsp; V4.8.3</div>
+          <h2>不用热点，让蓝牙听歌也有大封面</h2>
+          <p>同时下载手机端与车机端（版本一致），配对蓝牙后运行双端传图测试，就能把喜欢的专辑封面带上车机。</p>
+          <div class="cta-actions">
+            <a class="cta" href="../zh.html#download">下载两个 APK ↓</a>
+            <a class="cta-secondary" href="1gb-ram-android-head-unit-zh.html">看 1 GB 老车机改造故事</a>
+            <a class="cta-secondary" href="https://github.com/jarsin918/BT-CarAuto/issues">反馈你的车机机型 ↗</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="faq" class="article-faq">
+        <h2>常见问题</h2>
+        <details>
+          <summary>不用开 Wi-Fi 热点，怎么在安卓车机上显示蓝牙音乐专辑封面？</summary>
+          <p>在手机装 BT CarAuto 手机端、在兼容的安卓车机装车机端（Android 6.0+、版本一致），蓝牙配对并开启手机端通知访问，再运行内置「双端传图测试」。封面会压缩成约 22 KB 的小图走蓝牙数据通道同步，无需热点。</p>
+        </details>
+        <details>
+          <summary>为什么车机能通过蓝牙听到音乐，却没有显示专辑封面？</summary>
+          <p>声音走的是标准蓝牙 A2DP；专辑封面需要额外的元信息或数据通道，很多老旧安卓车机固件默认未支持或拦截了封面信息。</p>
+        </details>
+        <details>
+          <summary>为什么下一首的专辑封面位置显示问号（?）？</summary>
+          <p>部分音乐 App 只会在系统通知栏里共享当前歌曲，没有提供下一首待播信息，因此右侧会显示问号占位符。</p>
+        </details>
+        <details>
+          <summary>BT CarAuto 支持 Spotify、YouTube Music 等音乐 App 吗？</summary>
+          <p>支持，只要播放器在手机通知栏里显示歌名和封面即可同步到兼容车机；切歌、拖动进度和下一首预览能力取决于对应播放器本身。</p>
+        </details>
+      </section>
+    </div>
+  </article>
+</main>
+
+<footer class="article-footer">
+  <span>BT CarAuto &nbsp; · &nbsp; v4.8.3</span>
+  <nav>
+    <a href="../zh.html">中文首页</a>
+    <a href="../">English Home</a>
+    <a href="1gb-ram-android-head-unit-zh.html">1 GB 老车机攻略</a>
+    <a href="bluetooth-album-art-android-head-unit.html">English version</a>
+  </nav>
+</footer>
+</body></html>
