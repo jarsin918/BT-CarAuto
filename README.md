@@ -105,8 +105,18 @@ If BT CarAuto makes your drives more enjoyable, you can buy me a coffee. Support
 
 Check the recipient before confirming your payment.
 
+## Real-car guides
+
+- [How I Revived My Old Android Head Unit with 1 GB of RAM](https://jarsin918.github.io/BT-CarAuto/guides/1gb-ram-android-head-unit.html)
+- [Bluetooth Music Played, but Where Was the Album Art?](https://jarsin918.github.io/BT-CarAuto/guides/bluetooth-album-art-android-head-unit.html)
+- [Android Auto Drops When the Cable Moves? Why I Built a Bluetooth Dashboard](https://jarsin918.github.io/BT-CarAuto/guides/android-auto-disconnecting-bluetooth.html)
+- [No Android Auto? What to Try for Free on an Older Head Unit](https://jarsin918.github.io/BT-CarAuto/guides/free-android-auto-alternatives.html)
+- [Can I Use My Android Head Unit Without a Phone Hotspot?](https://jarsin918.github.io/BT-CarAuto/guides/android-head-unit-without-wifi.html)
+- [BT CarAuto vs Android Auto. Which Fits Your Drive?](https://jarsin918.github.io/BT-CarAuto/guides/bt-carauto-vs-android-auto.html)
+- [Slow Android Head Unit? Four Checks Before You Replace It](https://jarsin918.github.io/BT-CarAuto/guides/android-player-upgrade-guide.html)
+
 ## Feedback and notices
 
 When [reporting an issue](https://github.com/jarsin918/BT-CarAuto/issues), include device models, Android versions, both app versions, steps to reproduce and the image transfer test result. Remove locations, phone numbers and Bluetooth addresses from screenshots and logs. Keep unredacted vehicle reports private.
 
-This repository hosts the website and release downloads. Application source is private. [Third-party notices](NOTICE.txt)
+BT CarAuto by `jarsin918` is an independent project and is not affiliated with the unrelated “CarAuto BT” app on Google Play. This repository hosts the website and release downloads. Application source is private. [Third-party notices](NOTICE.txt)

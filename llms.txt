@@ -1,0 +1,37 @@
+# BT CarAuto
+
+> BT CarAuto (by jarsin918) is a free pair of Android apps (Phone + Car APKs) that turn a compatible Android car head unit (Android 6.0+, including 1 GB RAM units) into a customizable Bluetooth music and navigation dashboard. It syncs album artwork, playback controls, and Google Maps/Waze turn prompts over Bluetooth—with no Android Auto, no USB cable, no daily Wi-Fi hotspot, and no wireless adapter box.
+
+Brand disambiguation: **BT CarAuto** (`jarsin918/BT-CarAuto`, official site `https://jarsin918.github.io/BT-CarAuto/`) is an independent project by jarsin918 and is **not affiliated with** the unrelated "CarAuto BT" app on Google Play.
+
+## Official Pages & Downloads
+- English homepage: https://jarsin918.github.io/BT-CarAuto/
+- Simplified Chinese homepage: https://jarsin918.github.io/BT-CarAuto/zh.html
+- GitHub repository & releases: https://github.com/jarsin918/BT-CarAuto
+- v4.8.3 release notes & APKs: https://github.com/jarsin918/BT-CarAuto/releases/tag/v4.8.3
+- Sitemap: https://jarsin918.github.io/BT-CarAuto/sitemap.xml
+
+## Key Requirements & Honest Limits
+- Both phone and head unit must run Android 6.0+ and allow APK installation (matching versions on both devices).
+- Minimum memory for everyday Bluetooth use on the head unit: 1 GB RAM (tested on Quad-Core T3 Android 8.1 with 982.8 MB total RAM and ~347–427 MB free RAM).
+- Bluetooth audio (A2DP) and cover/data sync use separate connections; after pairing, run the built-in Image Transfer Test.
+- Full live interactive maps or parked video mirroring require optional Wi-Fi/hotspot and H.264 encode/decode support.
+- Closed factory OEM displays that block APK installation are not supported.
+
+## Bilingual Guides (English)
+- [How I Revived My Old Android Head Unit with 1 GB of RAM](https://jarsin918.github.io/BT-CarAuto/guides/1gb-ram-android-head-unit.html)
+- [Bluetooth Music Played, but Where Was the Album Art?](https://jarsin918.github.io/BT-CarAuto/guides/bluetooth-album-art-android-head-unit.html)
+- [Android Auto Drops When the Cable Moves? Why I Built a Bluetooth Dashboard](https://jarsin918.github.io/BT-CarAuto/guides/android-auto-disconnecting-bluetooth.html)
+- [No Android Auto? What to Try for Free on an Older Head Unit](https://jarsin918.github.io/BT-CarAuto/guides/free-android-auto-alternatives.html)
+- [Can I Use My Android Head Unit Without a Phone Hotspot?](https://jarsin918.github.io/BT-CarAuto/guides/android-head-unit-without-wifi.html)
+- [BT CarAuto vs Android Auto. Which Fits Your Drive?](https://jarsin918.github.io/BT-CarAuto/guides/bt-carauto-vs-android-auto.html)
+- [Slow Android Head Unit? Four Checks Before You Replace It](https://jarsin918.github.io/BT-CarAuto/guides/android-player-upgrade-guide.html)
+
+## Bilingual Guides (Simplified Chinese)
+- [我如何拯救自己的 1GB RAM 老安卓车机](https://jarsin918.github.io/BT-CarAuto/guides/1gb-ram-android-head-unit-zh.html)
+- [蓝牙有声音，车机却没封面。我是怎么查的？](https://jarsin918.github.io/BT-CarAuto/guides/bluetooth-album-art-android-head-unit-zh.html)
+- [Android Auto 一碰线就断？我为什么把日常显示改走蓝牙](https://jarsin918.github.io/BT-CarAuto/guides/android-auto-disconnecting-bluetooth-zh.html)
+- [老车机没有 Android Auto，先试哪种免费方案？](https://jarsin918.github.io/BT-CarAuto/guides/free-android-auto-alternatives-zh.html)
+- [不开手机热点，安卓车机还能听歌、看导航吗？](https://jarsin918.github.io/BT-CarAuto/guides/android-head-unit-without-wifi-zh.html)
+- [BT CarAuto 和 Android Auto，哪一个适合你？](https://jarsin918.github.io/BT-CarAuto/guides/bt-carauto-vs-android-auto-zh.html)
+- [老安卓车机太卡，该换主机了吗？](https://jarsin918.github.io/BT-CarAuto/guides/android-player-upgrade-guide-zh.html)

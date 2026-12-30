@@ -105,8 +105,18 @@ v4.8.3 正式版更换了签名。如果无法覆盖安装，请先备份设置�
 
 确认付款前请核对收款人。
 
+## 实车改造与使用攻略
+
+- [我如何拯救自己的 1GB RAM 老安卓车机](https://jarsin918.github.io/BT-CarAuto/guides/1gb-ram-android-head-unit-zh.html)
+- [蓝牙有声音，车机却没封面。我是怎么查的？](https://jarsin918.github.io/BT-CarAuto/guides/bluetooth-album-art-android-head-unit-zh.html)
+- [Android Auto 一碰线就断？我为什么把日常显示改走蓝牙](https://jarsin918.github.io/BT-CarAuto/guides/android-auto-disconnecting-bluetooth-zh.html)
+- [老车机没有 Android Auto，先试哪种免费方案？](https://jarsin918.github.io/BT-CarAuto/guides/free-android-auto-alternatives-zh.html)
+- [不开手机热点，安卓车机还能听歌、看导航吗？](https://jarsin918.github.io/BT-CarAuto/guides/android-head-unit-without-wifi-zh.html)
+- [BT CarAuto 和 Android Auto，哪一个适合你？](https://jarsin918.github.io/BT-CarAuto/guides/bt-carauto-vs-android-auto-zh.html)
+- [老安卓车机太卡，该换主机了吗？](https://jarsin918.github.io/BT-CarAuto/guides/android-player-upgrade-guide-zh.html)
+
 ## 反馈与说明
 
 [提交问题](https://github.com/jarsin918/BT-CarAuto/issues)时，请注明手机和车机型号、Android 版本、两端 App 版本、复现步骤及传图测试结果。公开截图和日志请遮住位置、手机号、蓝牙地址等个人信息，请勿上传未经脱敏的实车报告。
 
-此仓库提供官网和安装包下载，应用源码未公开。 [第三方声明](NOTICE.txt)
+BT CarAuto（`jarsin918/BT-CarAuto`）为独立项目，与 Google Play 上名为“CarAuto BT”的其他应用无关。此仓库提供官网和安装包下载，应用源码未公开。 [第三方声明](NOTICE.txt)
