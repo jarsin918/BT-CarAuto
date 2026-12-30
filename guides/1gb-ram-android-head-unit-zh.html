@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>我如何拯救自己的 1GB RAM 老安卓车机| BT CarAuto</title>
-<meta name="description" content="真实改造记录与实车照片：一台实测总内存 982.8 MB、可用仅约 347 MB 的 Android 8.1 老车机，如何通过 BT CarAuto 用蓝牙同步专辑封面与导航提示，不换车机、不开热点、不插 USB 线。">
+<title>我如何拯救自己的 1GB RAM 老安卓车机 | BT CarAuto</title>
+<meta name="description" content="从原车播放器的三个「未知」到凌晨拍下的三张《半糖主义》，这是我用 BT CarAuto 给 1 GB 安卓车机换界面的实车开发记录。">
 <link rel="canonical" href="https://jarsin918.github.io/BT-CarAuto/guides/1gb-ram-android-head-unit-zh.html">
 <link rel="alternate" hreflang="en" href="https://jarsin918.github.io/BT-CarAuto/guides/1gb-ram-android-head-unit.html">
 <link rel="alternate" hreflang="zh-Hans" href="https://jarsin918.github.io/BT-CarAuto/guides/1gb-ram-android-head-unit-zh.html">
@@ -9,7 +9,7 @@
 <meta property="og:site_name" content="BT CarAuto">
 <meta property="og:type" content="article">
 <meta property="og:title" content="我如何拯救自己的 1GB RAM 老安卓车机">
-<meta property="og:description" content="从「未知 / 未知 / 未知」的转圈唱片，到蓝牙全屏专辑封面与导航提示。附真实硬件日志（982.8 MB RAM、Android 8.1）与实车前后对比照片。">
+<meta property="og:description" content="从原车播放器的三个「未知」到凌晨拍下的三张《半糖主义》，这是我用 BT CarAuto 给 1 GB 安卓车机换界面的实车开发记录。">
 <meta property="og:url" content="https://jarsin918.github.io/BT-CarAuto/guides/1gb-ram-android-head-unit-zh.html">
 <meta property="og:image" content="https://jarsin918.github.io/BT-CarAuto/photos/story-demons.webp">
 <meta property="article:published_time" content="2026-12-30">
@@ -22,7 +22,7 @@
       "@type": "TechArticle",
       "@id": "https://jarsin918.github.io/BT-CarAuto/guides/1gb-ram-android-head-unit-zh.html#article",
       "headline": "我如何拯救自己的 1GB RAM 老安卓车机",
-      "description": "真实改造记录与实车照片：一台实测总内存 982.8 MB、可用仅约 347 MB 的 Android 8.1 老车机，如何通过 BT CarAuto 用蓝牙同步专辑封面与导航提示，不换车机、不开热点、不插 USB 线。",
+      "description": "从原车播放器的三个「未知」到凌晨拍下的三张《半糖主义》，这是我用 BT CarAuto 给 1 GB 安卓车机换界面的实车开发记录。",
       "inLanguage": "zh-Hans",
       "datePublished": "2026-12-30",
       "dateModified": "2026-12-30",
@@ -76,7 +76,7 @@
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "如何拯救只有 1GB RAM 的老安卓车机",
+          "name": "我如何拯救自己的 1GB RAM 老安卓车机",
           "item": "https://jarsin918.github.io/BT-CarAuto/guides/1gb-ram-android-head-unit-zh.html"
         }
       ]
@@ -89,7 +89,7 @@
           "name": "只有 1GB RAM 的安卓车机，有什么免费好用的音乐界面方案？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "BT CarAuto 是一套专为兼容低内存安卓车机（最低 1 GB RAM、Android 6.0+）设计的免费双端应用。手机照常运行 Spotify、YouTube Music 等音乐 App，车机端只负责通过蓝牙显示轻量的专辑封面、控制播放与转向提示，无需在车机上再安装完整版播放器。"
+            "text": "BT CarAuto 是一套专为兼容低内存安卓车机（实测 1 GB RAM、Android 6.0+）设计的免费双端应用。手机照常运行 Spotify、YouTube Music 等音乐 App，车机端只负责通过蓝牙显示轻量的专辑封面、控制播放与转向提示，无需在车机上再安装完整版播放器。"
           }
         },
         {
@@ -148,12 +148,10 @@
         <span>更新于 2026-12-30</span>
         <span>实测硬件：Quad-Core T3 · 982.8 MB RAM · Android 8.1</span>
       </div>
-      <p class="article-lead">我的老车机早就能用蓝牙听歌了。可手机上明明有一整张彩色专辑封面，抬头看中控，却只看到一张黑胶唱片和三行<strong>「未知」</strong>。我想让车里的屏幕也跟着每首歌换个气氛。偏偏这台车机只有 1 GB 内存，打开音乐 App 就卡，也不支持 Android Auto。于是我动手写了 <strong>BT CarAuto</strong>。</p>
+      <p class="article-lead">翻回相册我才发现，12 月 30 日凌晨，我在 73 秒里给同一首歌拍了三张照片。三张都是 S.H.E 的《半糖主义》，三张看起来都不一样。</p><p class="article-lead">十几天前，我还在看这台车机到底剩多少内存。</p>
 
       <aside class="tldr" aria-label="核心结论">
-        <div class="tldr-label">我的做法</div>
-        <p><strong>手机负责播歌和导航，车机负责显示和控制。</strong>我在手机和车机上各装一个 BT CarAuto 应用。只要车机允许应用通过蓝牙传数据，就能同步手机提供的封面和转向提示，无需插 USB 线、开热点或另买转接盒。完整地图投屏仍需 Wi-Fi 或热点。</p>
-      </aside>
+        <div class="tldr-label">我的做法</div><p>我保留原来的蓝牙音频，让手机跑音乐和导航。自己写的 BT CarAuto 分成手机端和车机端，把封面、歌名和转向提示送到中控，播放按键再把指令传回手机。日常同步不用热点，也不用 Android Auto。</p></aside>
 
       <figure class="hero-figure">
         <img src="../photos/story-demons.webp" width="1400" height="1050" alt="BT CarAuto 在 1GB RAM 老安卓车机上的夜间实拍，显示大幅 Imagine Dragons 专辑封面和动态波浪进度条">
@@ -163,12 +161,12 @@
       <nav class="toc" aria-label="目录">
         <strong>本文目录</strong>
         <ol>
-          <li><a href="#problems">这台老车机原本有多难用？</a></li>
-          <li><a href="#specs">实测硬件数据：可用内存只有 347–427 MB</a></li>
-          <li><a href="#breakthrough">转折点：不碰原车音频，用蓝牙传封面</a></li>
-          <li><a href="#engineering">我怎么减少 1 GB 车机的卡顿和封面错位？</a></li>
-          <li><a href="#results">实车前后对比与日夜效果实拍</a></li>
-          <li><a href="#limitations">坦诚说明：哪些情况不适用？</a></li>
+          <li><a href="#problems">我上车本来就能听歌</a></li>
+          <li><a href="#specs">12 月 18 日，先看看那 1 GB 还剩多少</a></li>
+          <li><a href="#breakthrough">12 月 19 日，封面亮了，日志却还在报错</a></li>
+          <li><a href="#engineering">12 月 21 日，手的倒影比按钮还大</a></li>
+          <li><a href="#results">12 月 30 日，同一首歌的 73 秒</a></li>
+          <li><a href="#limitations">你的车机也能这样用吗？</a></li>
           <li><a href="#try">如何在你的车机上免费体验</a></li>
           <li><a href="#faq">常见问题</a></li>
         </ol>
@@ -177,75 +175,70 @@
 
     <div class="article-body">
       <section id="problems">
-        <h2>1. 这台老车机原本有多难用？</h2>
-        <p>很多马来西亚及各地家用车装的平价安卓车机（我的测试车是 Perodua Myvi）其实功放、收音机、倒车影像都完全正常，仅仅为了界面和听歌体验就整台换掉实在太可惜。</p>
-        <p>但每天上车听歌，有几件事让我一直想改：</p>
-        <ul>
-          <li><strong>蓝牙听歌不显示封面和歌名：</strong>我拍到的原车播放器只有一张暗沉的唱片转盘，标题、歌手、专辑永远写着「未知」。</li>
-          <li><strong>不支持 Android Auto：</strong>车机没有原厂有线/无线 Android Auto，也没必要为了听歌再花钱买 CarPlay Box 或 AI Box。</li>
-          <li><strong>车机装完整版 App 卡顿严重：</strong>在 1 GB RAM 上直接跑现代流媒体或导航软件，切换界面卡顿、内存动辄见底，倒车回来还容易被系统杀后台。</li>
-          <li><strong>每天开热点很折腾：</strong>手机开热点既发热又掉电，上车还要手动确认连接，完全不符合「上车就走」的直觉。</li>
-        </ul>
-
+        <h2>我上车本来就能听歌</h2>
+        <p>每次说我在折腾老车机，都得先讲清楚这一点。手机连上蓝牙，歌就能从车里的喇叭放出来。可手机上那张漂漂亮亮的专辑封面，到了中控，剩下一张黑胶唱片。</p>
         <figure>
           <img src="../photos/stock.webp" width="1504" height="1128" loading="lazy" alt="原车播放器的黑胶图案旁，歌手、专辑和歌名都显示未知">
           <figcaption>12 月 20 日拍下的原车播放器。歌手、专辑、歌名，三个「未知」。</figcaption>
         </figure>
+        <p>照片里那三个「未知」，我现在还记得。换谁唱、换什么风格，坐进车里看到的都差不多。我想要的很简单，换一首歌，车里的气氛也跟着换。</p>
+        <p>直接在车机装音乐 App？我这台机器打开就卡。它又不支持 Android Auto。可收音机、喇叭、倒车影像都还能用，光为了这个换掉整台，我舍不得。</p>
       </section>
-
       <section id="specs">
-        <h2>2. 实测硬件数据：标称 1GB，可用不到一半</h2>
-        <p>在动手改界面之前，我先在车机上装了一个简单的检测工具（早期开发代号 <em>DashFlow</em>），直接读取真实硬件状态。数字比参数表上写得还要紧张：</p>
-
-        <div class="fig-grid">
-          <figure class="compact">
+        <h2>12 月 18 日，先看看那 1 GB 还剩多少</h2>
+        <p>我给早期版本取名 DashFlow，还做了一个检测页。照片里能看到系统列出了 79 个应用，总内存 982.8 MB，当时可用 427.3 MB。隔天调试页上又出现一个数字，347 MB。</p>
+        <figure class="compact">
             <img src="../photos/story-ram-inspector.webp" width="1200" height="448" loading="lazy" alt="车机实测内存读取截图：RAM total 982.8 MB，Available 427.3 MB，共 79 个应用">
             <figcaption>2026 年 12 月 18 日实测：总内存仅 <strong>982.8 MB</strong>，装了 79 个系统及常用应用后，空闲可用仅 <strong>427.3 MB</strong>。</figcaption>
           </figure>
-          <figure class="compact">
-            <img src="../photos/story-hardware-log.webp" width="1200" height="711" loading="lazy" alt="车机测试日志显示 QUAD-CORE T3 p1 API 27（Android 8.1），以及热点等待一分钟后超时的记录">
-            <figcaption>2026 年 12 月 22 日日志：真实平台为 <strong>QUAD-CORE T3 p1 · API 27（Android 8.1）</strong>；也可以看到依赖热点的连接在这次测试中等待了一分钟后超时。</figcaption>
-          </figure>
-        </div>
-
-        <p>12 月 19 日，调试页上又出现了一个数字，<strong>347 MB</strong>。这两次读数只是当时的内存快照，不能用来计算装了 BT CarAuto 能省多少内存。我决定先做一件事，<strong>把音乐和导航 App 留在手机上。</strong></p>
+        <p>这是两个时间点的读数，算不出优化省了多少内存。倒是让我想通了一件事。我的歌单、账号、流量都在手机里，手机也已经在播歌了。我干嘛还要这台老车机再跑一遍？</p>
       </section>
-
       <section id="breakthrough">
-        <h2>3. 转折点：保住原车蓝牙声音，用蓝牙传封面</h2>
-        <p>我的车机能用蓝牙播歌，屏幕却看不到手机上的专辑封面和下一步转向提示。而让车主每天开手机热点，又违背了方便省电的初衷。</p>
-        <p>于是我把整套链路拆成了三件事：</p>
-        <ul>
-          <li><strong>声音继续走原车蓝牙：</strong>不折腾音频路由，修封面时绝不打断听歌和方向盘音量。</li>
-          <li><strong>封面、歌名与转向提示走蓝牙数据通道：</strong>手机读取正在播放的媒体通知及 Google Maps / Waze 导航提示，把封面压缩成小体积 JPEG 后直接发给车机。</li>
-          <li><strong>Wi-Fi / 热点改为按需可选：</strong>日常通勤根本不用开热点；只有停车想看完整地图或视频无线投屏时，再连同一 Wi-Fi 或热点。</li>
-        </ul>
-
-        <div class="fig-grid">
-          <figure class="compact">
+        <h2>12 月 19 日，封面亮了，日志却还在报错</h2>
+        <p>我让手机从播放器提供的信息里拿到歌名和封面，把封面缩小再传给车机。那天有一张 500 像素的图，压完只有 22,138 字节。</p>
+        <div class="fig-grid"><figure class="compact">
             <img src="../photos/story-spp-debug.webp" width="1200" height="313" loading="lazy" alt="实测日志：DashFlow 2.0.1，SDK 27，RAM 347 MB，SPP OK，500px 图片仅 22138 字节">
             <figcaption>2026 年 12 月 19 日：可用内存仅 <strong>347 MB</strong> 时，成功通过蓝牙 SPP 收到 <strong>500 px / 22,138 字节（约 22 KB）</strong> 的 JPEG 封面。</figcaption>
-          </figure>
-          <figure>
+          </figure><figure>
             <img src="../photos/story-first-art.webp" width="1400" height="1050" loading="lazy" alt="2026 年 12 月 19 日雨夜实车测试，早期原型成功通过蓝牙显示专辑封面和配色背景">
-            <figcaption>2026 年 12 月 19 日雨夜：早期原型第一次在不插线、不开热点的情况下，于实车屏幕上点亮了真实的专辑封面。</figcaption>
-          </figure>
-        </div>
-
-        <p>仔细看这张日志，同一屏上既有 <code>SPP OK</code>，又有 <code>Session unavailable</code>。这次封面只有约 22 KB，但图片能传过来，不代表播放状态也跟上了。后来我测试时会连跳三首歌，看喇叭里已经唱到第三首时，屏幕上还会不会挂着第一首的封面。</p>
+            <figcaption>12 月 19 日雨夜，早期版本已经能在车里显示封面。</figcaption>
+          </figure></div>
+        <p>把那张调试照放大看，上面写着 SPP OK，下面连着两行 Session unavailable。封面这一步有了结果，播放状态却还得单独查。好不容易在雨夜拍到一张能看的界面，我还不能收工。</p>
       </section>
-
       <section id="engineering">
-        <h2>4. 我怎么减少 1 GB 车机的卡顿和封面错位？</h2>
-        <p>让封面「成功显示一次」其实只是第一步，真正难的是每天上车都能稳定工作：手机锁屏、快速切歌、挂倒挡退出再回来、熄火重启动。下面这些改动，对 1 GB 老车机体验提升最明显：</p>
-        <ul>
-          <li><strong>车机不再安装第二套音乐 App：</strong>手机负责解码、联网、管理歌单，车机只显示图片、歌名、进度条和播放按键。</li>
-          <li><strong>背景取色与缓存异步处理：</strong>根据封面抽取主题色移出 UI 主线程，并在系统提示内存吃紧（<code>onTrimMemory</code>）时主动释放非当前封面缓存，尽量避免被杀后台。</li>
-          <li><strong>防止旧图覆盖新歌：</strong>快速连续切歌（A → B → C）时，丢弃迟到的旧歌曲图片，避免画面卡在上一首的封面。</li>
-          <li><strong>断线后尝试自动重连。</strong>我会在锁屏唤醒、退出倒车影像后，分别检查声音、歌名和封面有没有恢复。不同车机的后台限制会影响重连。</li>
-          <li><strong>蓝牙轻量转向提示：</strong>日常导航只渲染清晰的转向箭头、距离、路名和预计到达时间，不必让老 GPU 不停重绘沉重的地图瓦片。</li>
-        </ul>
-
+        <h2>12 月 21 日，手的倒影比按钮还大</h2>
+        <figure><img loading="lazy" width="1280" height="960" alt="12 月 21 日，周杰伦《稻香》。" src="../photos/rice-field.webp"><figcaption>12 月 21 日，周杰伦《稻香》。</figcaption></figure>
+        <p>这张《稻香》我一直留着。反光很严重，连我怎么拿手机都拍进去了。可你看中间，周杰伦的名字、封面、暂停键终于挤进了同一张小卡片。再往旁边看，还留了一块地方给导航。</p>
+        <p>接下来我专门连跳三首歌。耳朵已经听到第三首，第一首的图才传完怎么办？我让程序在换图前再核对一次当前歌曲。取背景色的工作挪到后台，系统提醒内存吃紧时，就先清掉暂时用不到的封面缓存。</p>
+        <p>还有一次，我让车机开热点等手机加入。从 19:22:10 等到 19:23:10，超时。每天上车要是这样等，歌都唱到副歌了。后来日常只传转向提示，想投完整地图时才连 Wi-Fi。</p>
+        <figure class="compact">
+            <img src="../photos/story-hardware-log.webp" width="1200" height="711" loading="lazy" alt="车机测试日志显示 QUAD-CORE T3 p1 API 27（Android 8.1），以及热点等待一分钟后超时的记录">
+            <figcaption>12 月 22 日的实测记录。车机是 Quad-Core T3 p1，运行 Android 8.1。</figcaption>
+          </figure>
+      </section>
+      <section id="results">
+        <h2>12 月 30 日，同一首歌的 73 秒</h2>
+        <p>回到开头那三张照片。拍第一张时我想看一排封面。第二张把导航塞进底栏，歌还能占满屏幕。第三张干脆让封面边缘融进背景。你看，歌都没换，气氛已经换了三次。</p>
+        <div class="fig-grid-3"><figure><img loading="lazy" width="1440" height="1080" alt="00:14:49 · 封面画廊" src="../photos/she-covers.webp"><figcaption>00:14:49 · 封面画廊</figcaption></figure><figure><img loading="lazy" width="1400" height="1050" alt="00:15:34 · 转向提示在底栏" src="../photos/art-dock-nav.webp"><figcaption>00:15:34 · 转向提示在底栏</figcaption></figure><figure><img loading="lazy" width="1400" height="1050" alt="00:16:02 · 封面融进背景" src="../photos/bt-she-night.webp"><figcaption>00:16:02 · 封面融进背景</figcaption></figure></div>
+        <p>到了 00:26，王心凌的《Honey》才播了 11 秒，我又拍了一张。屏幕从刚才的桃红变成了橘红，底下刚好有一条橘色的车内灯。</p>
+        <figure><img loading="lazy" width="1504" height="1128" alt="00:26 · 王心凌《Honey》，播放到 0:11。" src="../photos/classic.webp"><figcaption>00:26 · 王心凌《Honey》，播放到 0:11。</figcaption></figure>
+        <div class="callout"><p><strong>蓝牙听歌，第一天就可以。可到这时候，我才会因为一首歌刚刚开始，想给自己的车机拍张照。</strong></p></div>
+        <p>我把自己手搓的界面发上 Threads，结果好多人 inbox 我，想知道自己的车机能不能用。从 Version 1 改到后来，我自己都数不清了。写成正式版以后，我最想让大家先试的，反而是一张小小的测试图。</p>
+        <div class="fig-grid"><figure>
+            <img src="../photos/story-voice-day.webp" width="1400" height="1050" loading="lazy" alt="BT CarAuto 白天实车效果，蓝色渐变背景匹配 Rokudenashi 的 Voice 封面，界面清晰">
+            <figcaption><strong>白天可视效果：</strong>高对比度文字与跟随《Voice》（Rokudenashi）封面变化的蓝色氛围光。</figcaption>
+          </figure><figure>
+            <img src="../photos/story-still-feel.webp" width="1400" height="1050" loading="lazy" alt="BT CarAuto 夜间实车效果，half alive 的 still feel 专辑封面柔和融合进暖色渐变背景，配波浪进度条">
+            <figcaption><strong>夜间边缘渐隐融合：</strong>封面自然融入暖色背景，搭配丝带波浪进度条（<em>still feel.</em> — half·alive）。</figcaption>
+          </figure></div>
+        <div class="fig-grid"><figure>
+            <img src="../photos/covers.webp" width="1504" height="1128" loading="lazy" alt="BT CarAuto 三张专辑封面画廊布局实车照片">
+            <figcaption><strong>三张封面画廊：</strong>上一首、当前播放与下一首封面并排悬浮，日常同样只走蓝牙。</figcaption>
+          </figure><figure>
+            <img src="../photos/directions.webp" width="1504" height="1128" loading="lazy" alt="BT CarAuto 导航与音乐分屏实拍，左侧 Google Maps 转向提示与到达时间，右侧专辑封面与控制键">
+            <figcaption><strong>导航与音乐分屏：</strong>左侧显示 Google Maps 转向箭头、距离和到达时间，右侧保留专辑封面与切歌键。</figcaption>
+          </figure></div>
+        <p>写到这里，我又翻回最早那张照片。喇叭没换，屏幕没换，内存也还是那 1 GB。以前我拍它，是为了记下哪里出了问题。凌晨那三张，我是因为喜欢才拍的。</p>
         <div class="table-wrap">
           <table>
             <thead>
@@ -259,7 +252,7 @@
               <tr>
                 <td><strong>专辑封面与歌名</strong></td>
                 <td>黑胶转圈，三行「未知 / 未知 / 未知」</td>
-                <td>高清同步封面、歌名、歌手、进度条与动态取色背景</td>
+                <td>同步封面、歌名、歌手、进度条与动态取色背景</td>
               </tr>
               <tr>
                 <td><strong>车机内存压力</strong></td>
@@ -268,7 +261,7 @@
               </tr>
               <tr>
                 <td><strong>每天连接方式</strong></td>
-                <td>有线 USB 易松动断连；开热点手机发热掉电</td>
+                <td>开热点要等车机和手机连上</td>
                 <td>蓝牙直连同步音乐、控制与导航提示（免热点）</td>
               </tr>
               <tr>
@@ -284,55 +277,15 @@
             </tbody>
           </table>
         </div>
-      </section>
-
-      <section id="results">
-        <h2>5. 实车前后对比：白天、夜晚、导航分屏</h2>
-        <p>从 12 月 18 日到 12 月 30 日，同一块 Quad-Core T3 Android 8.1 屏幕，一步步从满屏调试日志变成了可以随心情切换的多种布局：</p>
-
-        <div class="fig-grid">
-          <figure>
-            <img src="../photos/story-voice-day.webp" width="1400" height="1050" loading="lazy" alt="BT CarAuto 白天实车效果，蓝色渐变背景匹配 Rokudenashi 的 Voice 封面，界面清晰">
-            <figcaption><strong>白天可视效果：</strong>高对比度文字与跟随《Voice》（Rokudenashi）封面变化的蓝色氛围光。</figcaption>
-          </figure>
-          <figure>
-            <img src="../photos/story-still-feel.webp" width="1400" height="1050" loading="lazy" alt="BT CarAuto 夜间实车效果，half alive 的 still feel 专辑封面柔和融合进暖色渐变背景，配波浪进度条">
-            <figcaption><strong>夜间边缘渐隐融合：</strong>封面自然融入暖色背景，搭配丝带波浪进度条（<em>still feel.</em> — half·alive）。</figcaption>
-          </figure>
-        </div>
-
-        <div class="fig-grid">
-          <figure>
-            <img src="../photos/covers.webp" width="1504" height="1128" loading="lazy" alt="BT CarAuto 三张专辑封面画廊布局实车照片">
-            <figcaption><strong>三张封面画廊：</strong>上一首、当前播放与下一首封面并排悬浮，日常同样只走蓝牙。</figcaption>
-          </figure>
-          <figure>
-            <img src="../photos/directions.webp" width="1504" height="1128" loading="lazy" alt="BT CarAuto 导航与音乐分屏实拍，左侧 Google Maps 转向提示与到达时间，右侧专辑封面与控制键">
-            <figcaption><strong>导航与音乐分屏：</strong>左侧显示 Google Maps 转向箭头、距离和到达时间，右侧保留专辑封面与切歌键。</figcaption>
-          </figure>
-        </div>
-
         <p>想看动态效果和全部六种实拍布局？可以前往 <a class="inline" href="../zh.html#video">BT CarAuto 中文官网观看 1:38 介绍视频</a>。</p>
       </section>
-
       <section id="limitations">
-        <h2>6. 坦诚说明：哪些情况不适用？</h2>
-        <p>我不打算承诺「所有车机 100% 通用」。根据实际踩坑经验，安装前建议先确认这几点：</p>
-        <ul>
-          <li><strong>必须能安装 APK：</strong>手机和车机均需 <strong>Android 6.0 或以上</strong>。只能用 Android Auto、无法安装 APK 的封闭原厂屏幕不适用。</li>
-          <li><strong>能蓝牙听歌 ≠ 能传封面数据：</strong>部分安卓车机固件会屏蔽第三方应用的蓝牙数据通道。配对后，直接运行 BT CarAuto 内置的<strong>「双端传图测试」</strong>就能第一时间确认。</li>
-          <li><strong>完整地图与视频投屏仍需 Wi-Fi：</strong>蓝牙负责转向提示、路名和距离；无线投屏看完整地图或视频，需要两端连到可互通的 Wi-Fi 或热点，且支持 H.264 编解码（部分视频 App 会限制截屏投屏）。</li>
-          <li><strong>部分按钮取决于手机播放器：</strong>如果手机通知栏本身不提供下一首预览或进度条拖动，车机端对应功能也会受限。</li>
-          <li><strong>v4.8.3 签名更换提示：</strong>如果之前装过早期测试版，覆盖安装前请先备份设置；若提示无法覆盖，卸载旧版会清除本地数据。</li>
-        </ul>
+        <h2>你的车机也能这样用吗？</h2>
+        <p>手机和车机都要运行 Android 6.0 或以上，允许安装 APK。部分车机能播蓝牙音乐，却不允许第三方应用传图。建议先跑双端传图测试。</p><p>封面、切歌、下一首预览和导航提示取决于手机应用提供的信息与控制权限。在线听歌和导航仍可能使用手机流量。完整投屏需要 Wi-Fi 或热点、兼容的 H.264 编解码能力，部分应用会限制投屏。</p><p><strong>v4.8.3 签名更换提示：</strong>如果之前装过早期测试版，覆盖安装前请先备份设置；若提示无法覆盖，卸载旧版会清除本地数据。</p>
       </section>
 
       <section id="try">
-        <div class="cta-box">
-          <div class="eyebrow">免费下载 &nbsp; / &nbsp; V4.8.3</div>
-          <h2>在你的安卓车机上免费试试 BT CarAuto</h2>
-          <p>手机安装<strong>手机端 APK</strong>，车机安装<strong>车机端 APK</strong>（两端版本保持一致）。系统蓝牙配对后，在手机上允许通知访问，再运行内置的双端传图测试即可。</p>
-          <div class="cta-actions">
+        <div class="cta-box"><div class="eyebrow">BT CarAuto · v4.8.3</div><h2>在你的车上试一张封面</h2><p>免费下载两个 APK。手机装 Phone，车机装 Car。配对并授权通知访问后，先做双端传图测试。</p><div class="cta-actions">
             <a class="cta" href="../zh.html#download">下载两个 APK ↓</a>
             <a class="cta-secondary" href="../zh.html#setup">查看安装步骤</a>
             <a class="cta-secondary" href="https://github.com/jarsin918/BT-CarAuto/issues">提交你的车机实测机型 ↗</a>
@@ -346,7 +299,7 @@
         <h2>常见问题</h2>
         <details>
           <summary>只有 1GB RAM 的安卓车机，有什么免费好用的音乐界面方案？</summary>
-          <p>BT CarAuto 是一套专为兼容低内存安卓车机（最低 1 GB RAM、Android 6.0+）设计的免费双端应用。手机照常运行 Spotify、YouTube Music 等音乐 App，车机端只负责通过蓝牙显示轻量的专辑封面、控制播放与转向提示，无需在车机上再安装完整版播放器。</p>
+          <p>BT CarAuto 是一套专为兼容低内存安卓车机（实测 1 GB RAM、Android 6.0+）设计的免费双端应用。手机照常运行 Spotify、YouTube Music 等音乐 App，车机端只负责通过蓝牙显示轻量的专辑封面、控制播放与转向提示，无需在车机上再安装完整版播放器。</p>
         </details>
         <details>
           <summary>不用开 Wi-Fi 热点，安卓车机也能显示蓝牙音乐专辑封面吗？</summary>
