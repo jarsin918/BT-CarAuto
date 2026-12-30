@@ -2,3 +2,28 @@
 @media(max-width:940px){.hero,.cards{grid-template-columns:1fr}.hero{gap:60px;padding:50px 0}.product{max-width:690px;width:100%;margin:auto}.copy{padding:0}.copy p{max-width:540px}section{padding:54px 0}}
 @media(max-width:580px){header{height:72px}.brand{font-size:19px;gap:4px}nav{gap:14px;font-size:13px}nav a:first-child{display:none}button,.tabs button{padding:6px 10px}.tabs{font-size:13px;gap:0}p,li{font-size:16px}.guide{margin-left:16px}.cta{padding:12px 18px}article{padding:24px}h1{font-size:12vw}.hero{gap:44px}footer{font-size:13px}}
 .why p{max-width:880px}.why article p{margin:0}.why h3{line-height:1.4}.why summary{cursor:pointer;color:#84bfff;font-size:18px}.why details p{margin:14px 0 0}html[lang=en] h1{font-size:clamp(36px,4.6vw,64px)}@media(max-width:580px){html[lang=en] h1{font-size:11vw}}
+
+.problem{width:94px;display:block;filter:drop-shadow(0 0 14px #368fff55)}
+#photos h2{margin-bottom:12px}
+.pair,.choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.pair{margin:26px 0 18px}
+.pair button,.choices button,#viewer{padding:0;overflow:hidden;border-radius:16px}
+.shot{position:relative;cursor:zoom-in}
+.shot img,.choices img,#viewer img{display:block;width:100%;height:auto}
+.shot span{position:absolute;top:12px;left:12px;background:#060d1ee6;color:white;padding:5px 13px;border-radius:24px;font-size:14px}
+.shot:last-child span{background:#1257cf}
+.choices{grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}
+.choices button{font-size:14px;background:#101a2c;color:#bccade;display:flex;flex-direction:column;align-items:center}
+.choices span{padding:8px 2px;margin:auto;line-height:1.35}
+.choices img{aspect-ratio:1.9;object-fit:cover;opacity:.72}
+.choices button[aria-pressed=true],.choices button:hover,.shot:hover{border-color:#75ceff;box-shadow:0 0 0 1px #75ceff;color:white;background:#133871}
+.choices button:is(:hover,[aria-pressed=true]) img{opacity:1}
+#viewer{background:#101a2c;border:0;color:white;width:min(94vw,104vh,1504px);margin:auto}
+#viewer::backdrop{background:#030611eb}
+#viewer div{display:flex;justify-content:space-between;align-items:center;padding:10px 16px}
+@media(max-width:760px){.pair{grid-template-columns:1fr;gap:10px}.choices{grid-template-columns:repeat(3,minmax(0,1fr))}.choices button{font-size:13px}.shot span{font-size:12px;top:8px;left:8px}}
+
+#heroPhoto img{display:block;width:100%;height:auto;aspect-ratio:1.67;object-fit:cover;object-position:50% 67%;border-radius:4cqw;box-shadow:0 18px 70px #b21bcb38}
+.tabs{flex-wrap:wrap}
+html[lang=zh-Hans] h1{font-size:clamp(34px,4.6vw,68px)}
+@media(max-width:760px){html[lang=zh-Hans] h1{font-size:11vw}}
