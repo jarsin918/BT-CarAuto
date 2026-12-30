@@ -227,3 +227,6 @@ SOFTWARE.
    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
    See the License for the specific language governing permissions and
    limitations under the License.
+
+Website illustrations: Microsoft Fluent Emoji (Electric plug, Turtle, Fire, Money with wings)
+https://github.com/microsoft/fluentui-emoji - MIT, see photos/LICENSE-Fluent.txt
