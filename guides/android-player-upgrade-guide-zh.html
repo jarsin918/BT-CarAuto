@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>安卓车机升级指南：不换主机，免费翻新老车机 | BT CarAuto</title>
+<meta name="description" content="想升级老旧安卓车机又不想立刻花钱换主机？按这份 4 步检查清单走：查看真实内存与 Android 版本、清理后台提速、用 BT CarAuto 免费升级蓝牙专辑封面与导航提示，以及什么时候才真值得换新机。">
+<link rel="canonical" href="https://jarsin918.github.io/BT-CarAuto/guides/android-player-upgrade-guide-zh.html">
+<link rel="alternate" hreflang="en" href="https://jarsin918.github.io/BT-CarAuto/guides/android-player-upgrade-guide.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://jarsin918.github.io/BT-CarAuto/guides/android-player-upgrade-guide-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://jarsin918.github.io/BT-CarAuto/guides/android-player-upgrade-guide.html">
+<meta property="og:site_name" content="BT CarAuto">
+<meta property="og:type" content="article">
+<meta property="og:title" content="安卓车机升级指南：不换主机，免费翻新老车机">
+<meta property="og:description" content="先查硬件、再做瘦身，用 BT CarAuto 免费给老安卓车机换上现代封面界面与导航提示——马来西亚 Perodua Myvi 实测总结。">
+<meta property="og:url" content="https://jarsin918.github.io/BT-CarAuto/guides/android-player-upgrade-guide-zh.html">
+<meta property="og:image" content="https://jarsin918.github.io/BT-CarAuto/photos/polaroid-night.webp">
+<meta property="article:published_time" content="2026-12-30">
+<meta property="article:modified_time" content="2026-12-30">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "@id": "https://jarsin918.github.io/BT-CarAuto/guides/android-player-upgrade-guide-zh.html#article",
+      "headline": "安卓车机升级指南：不换主机，免费翻新老车机",
+      "description": "想升级老旧安卓车机又不想立刻花钱换主机？按这份 4 步检查清单走：查看真实内存与 Android 版本、清理后台提速、用 BT CarAuto 免费升级蓝牙专辑封面与导航提示，以及什么时候才真值得换新机。",
+      "inLanguage": "zh-Hans",
+      "datePublished": "2026-12-30",
+      "dateModified": "2026-12-30",
+      "author": {"@type": "Person", "name": "jarsin918", "url": "https://github.com/jarsin918"},
+      "publisher": {"@type": "Organization", "name": "BT CarAuto", "url": "https://jarsin918.github.io/BT-CarAuto/zh.html", "logo": {"@type": "ImageObject", "url": "https://jarsin918.github.io/BT-CarAuto/logo.webp"}},
+      "mainEntityOfPage": "https://jarsin918.github.io/BT-CarAuto/guides/android-player-upgrade-guide-zh.html",
+      "image": [
+        "https://jarsin918.github.io/BT-CarAuto/photos/polaroid-night.webp",
+        "https://jarsin918.github.io/BT-CarAuto/photos/stock.webp",
+        "https://jarsin918.github.io/BT-CarAuto/photos/story-ram-inspector.webp",
+        "https://jarsin918.github.io/BT-CarAuto/photos/story-demons.webp",
+        "https://jarsin918.github.io/BT-CarAuto/photos/covers.webp"
+      ],
+      "about": {"@type": "SoftwareApplication", "@id": "https://jarsin918.github.io/BT-CarAuto/zh.html#app", "name": "BT CarAuto", "url": "https://jarsin918.github.io/BT-CarAuto/zh.html", "operatingSystem": "Android 6.0+", "applicationCategory": "MultimediaApplication", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "BT CarAuto", "item": "https://jarsin918.github.io/BT-CarAuto/zh.html"},
+        {"@type": "ListItem", "position": 2, "name": "安卓车机升级指南", "item": "https://jarsin918.github.io/BT-CarAuto/guides/android-player-upgrade-guide-zh.html"}
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type": "Question", "name": "老安卓车机应该先软件升级，还是直接换新主机？", "acceptedAnswer": {"@type": "Answer", "text": "只要屏幕触控、喇叭功放、收音机和倒车影像都还正常，建议先做免费软件升级：清理无用后台、把沉重的音乐和导航 App 留给手机，再装 BT CarAuto 通过蓝牙显示现代专辑封面、控制与转向提示。"}},
+        {"@type": "Question", "name": "升级前要检查安卓车机的哪些参数？", "acceptedAnswer": {"@type": "Answer", "text": "重点看三项：Android 版本（BT CarAuto 需 6.0+）、真实可用 RAM（即使 1 GB 也能顺畅跑日常蓝牙同步），以及车机是否允许安装 APK 并支持蓝牙数据传输。"}},
+        {"@type": "Question", "name": "马来西亚常见的安卓车机（如 Perodua Myvi 后装机）能用吗？", "acceptedAnswer": {"@type": "Answer", "text": "BT CarAuto 本身就在马来西亚的 Perodua Myvi 后装 Quad-Core T3 Android 8.1 车机（982.8 MB 内存）上长期实车测试。不过不同品牌固件存在差异，配对后请运行内置「双端传图测试」确认。"}},
+        {"@type": "Question", "name": "什么情况才真的值得花钱换新安卓车机？", "acceptedAnswer": {"@type": "Answer", "text": "触控失灵、功放断音、倒车影像卡顿严重、系统封闭无法装 APK，或你明确需要原厂内置无线 Android Auto / CarPlay 及高速独立 4G 流量卡体验时，才值得换新硬件。"}}
+      ]
+    }
+  ]
+}</script>
+<link rel="icon" href="../logo.webp">
+<link rel="stylesheet" href="../style.css?v=geo3">
+<link rel="stylesheet" href="article.css?v=1">
+</head>
+<body>
+<header>
+  <a class="brand" href="../zh.html"><span><img src="../logo.webp" alt=""></span>BT CarAuto</a>
+  <nav>
+    <a href="../zh.html#download">下载 APK</a>
+    <a href="https://github.com/jarsin918/BT-CarAuto">GitHub ↗</a>
+    <a href="android-player-upgrade-guide.html" id="lang" hreflang="en">English</a>
+  </nav>
+</header>
+
+<main class="article-wrap">
+  <nav class="breadcrumb" aria-label="面包屑导航">
+    <a href="../zh.html">BT CarAuto 首页</a><span>/</span><span>指南 · 安卓车机升级指南</span>
+  </nav>
+
+  <article>
+    <header class="article-hero" style="display:block;height:auto;min-height:0">
+      <div class="eyebrow"><i></i> 完整清单 &nbsp; / &nbsp; 先软件后硬件</div>
+      <h1>安卓车机升级指南：不换主机，免费翻新老车机</h1>
+      <div class="article-meta">
+        <span>作者：jarsin918（开发者）</span>
+        <span>更新于 2026-12-30</span>
+        <span>马来西亚 Perodua Myvi 后装 Android 8.1 实测</span>
+      </div>
+      <p class="article-lead">想升级老旧的安卓车机（Android Player / Android Head Unit），未必需要马上拆中控花几百上千换新机。按这 4 步检查清单走一遍，你能清楚判断免费软件翻新够不够用，以及什么时候才真值得换新硬件。</p>
+
+      <aside class="tldr" aria-label="核心结论">
+        <div class="tldr-label">结论先行（TL;DR）</div>
+        <p>如果老车机的屏幕、声音、倒车影像都还正常，花钱换机前先做这 4 步：（1）检查真实 Android 版本与可用内存；（2）清理后台与自动更新；（3）把 Spotify / YouTube Music / Waze / Google Maps 留给手机；（4）装上免费的 <a class="inline" href="../zh.html">BT CarAuto</a>，靠蓝牙同步现代专辑封面、动态配色、播放控制与转向提示。</p>
+      </aside>
+
+      <figure class="hero-figure">
+        <img src="../photos/polaroid-night.webp" width="1400" height="1050" alt="BT CarAuto 拍立得倾斜封面布局在升级后的老安卓车机上夜间实拍">
+        <figcaption>同一台老安卓车机开启拍立得历史封面布局——没换硬件、没插 USB 线、没开每日热点。</figcaption>
+      </figure>
+    </header>
+
+    <div class="article-body">
+      <section>
+        <h2>第 1 步：花钱前，先摸清手头车机的真实底细</h2>
+        <p>打开车机的「设置 → 关于本机」或用检测工具确认 4 件事：</p>
+        <ul>
+          <li><strong>Android 版本：</strong>6.0 及以上就能跑 BT CarAuto 和大多数轻量工具。</li>
+          <li><strong>真实可用 RAM：</strong>很多标称「1 GB」的入门车机，开机后实际空闲往往只剩 350–450 MB。</li>
+          <li><strong>硬件健康度：</strong>只要触控灵敏、音响正常、倒车影像不拖影，底子就完全值得留着。</li>
+          <li><strong>能否安装 APK：</strong>开放式安卓车机可以侧载 APK；封闭原厂屏幕则不行。</li>
+        </ul>
+
+        <figure class="compact">
+          <img src="../photos/story-ram-inspector.webp" width="1200" height="448" loading="lazy" alt="实测安卓车机总内存 982.8 MB，可用 427.3 MB">
+          <figcaption>我那台老车机的真实数据：<strong>总内存 982.8 MB，空闲 427.3 MB</strong>——跑完整流媒体很吃力，跑 BT CarAuto 很轻松。</figcaption>
+        </figure>
+      </section>
+
+      <section>
+        <h2>第 2 步：给车机瘦身（立刻变顺不少）</h2>
+        <p>老车机之所以越来越卡，多半是因为几个后台 App 在抢那不到 500 MB 的剩余内存：</p>
+        <ul>
+          <li>卸载或停用车机上平时根本不用的重复音乐/导航软件。</li>
+          <li>关闭应用商店自动更新，避免一连 WiFi 就疯狂卡顿。</li>
+          <li>2 GB 以下内存少用厚重的 3D 动态壁纸。</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>第 3 步：用 BT CarAuto 免费升级日常体验</h2>
+        <p>不再逼着老 CPU 去跑沉重的新版 App，而是让手机承担解码、联网与导航，车机装 <a class="inline" href="../zh.html">BT CarAuto</a> 专门负责蓝牙显示与控制：</p>
+
+        <div class="fig-grid">
+          <figure>
+            <img src="../photos/stock.webp" width="1504" height="1128" loading="lazy" alt="安装前原车蓝牙播放器只有三行未知，无封面">
+            <figcaption><strong>升级前：</strong>单调的原车蓝牙页，三行「未知」、无封面。</figcaption>
+          </figure>
+          <figure>
+            <img src="../photos/story-demons.webp" width="1400" height="1050" loading="lazy" alt="升级后夜间 BT CarAuto 大幅专辑封面与波形进度条">
+            <figcaption><strong>升级后：</strong>大幅封面、封面取色背景与波形进度条，全程走蓝牙。</figcaption>
+          </figure>
+        </div>
+
+        <p>不同后装安卓车机方案（Allwinner / Topway / FY / UIS 等）对蓝牙数据的支持各不相同，配对后运行内置的<strong>「双端传图测试」</strong>就能第一时间确认兼容性。</p>
+      </section>
+
+      <section>
+        <h2>第 4 步：软件翻新 vs 换新主机，怎么判断？</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>你的车机现状</th>
+                <th>更划算的选择</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>屏幕、音响、倒车影像都正常，只是界面丑、没封面、没 Android Auto</td>
+                <td><strong>免费软件升级</strong>（瘦身 + BT CarAuto 蓝牙同步）</td>
+              </tr>
+              <tr>
+                <td>1–2 GB 内存直接跑 Spotify / Waze 很卡</td>
+                <td><strong>重 App 留给手机</strong> + BT CarAuto（不用急着花钱换机）</td>
+              </tr>
+              <tr>
+                <td>触控失灵、声音断续、功放损坏或倒车影像严重卡顿</td>
+                <td><strong>直接换新硬件</strong>（建议 4 GB+ 内存、自带无线 AA/CarPlay、散热靠谱）</td>
+              </tr>
+              <tr>
+                <td>明确想要独立 4G 流量卡、车机直跑全功能地图和原厂无线 CarPlay/AA</td>
+                <td><strong>升级新硬件</strong>体验更完整</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="callout">
+          <p><strong>一起建立真实车型兼容表：</strong>不同品牌的后装安卓车机表现差异很大。如果你在自己的车上（尤其是马来西亚常见的 Myvi、Axia、Bezza、Saga、Civic、Vios 等后装车机）测过 BT CarAuto，欢迎到 <a class="inline" href="https://github.com/jarsin918/BT-CarAuto/issues">GitHub Issues ↗</a> 留下车机型号、内存、Android 版本与测试结果！</p>
+        </div>
+      </section>
+
+      <section>
+        <div class="cta-box">
+          <div class="eyebrow">免费升级 &nbsp; / &nbsp; V4.8.3</div>
+          <h2>买新车机前，先花 5 分钟免费试试</h2>
+          <p>下载同版本的手机端与车机端 APK，蓝牙配对后开启手机端通知访问，运行内置双端传图测试。</p>
+          <div class="cta-actions">
+            <a class="cta" href="../zh.html#download">下载两个 APK ↓</a>
+            <a class="cta-secondary" href="1gb-ram-android-head-unit-zh.html">1GB 老车机实测记录</a>
+            <a class="cta-secondary" href="free-android-auto-alternatives-zh.html">5 种替代方案对比</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="faq" class="article-faq">
+        <h2>常见问题</h2>
+        <details>
+          <summary>老安卓车机应该先软件升级，还是直接换新主机？</summary>
+          <p>只要触控、音响、收音机和倒车影像正常，先做免费软件翻新：清理后台、把重 App 留手机，再装 BT CarAuto 走蓝牙看封面、控制和转向提示。</p>
+        </details>
+        <details>
+          <summary>升级前要检查安卓车机的哪些参数？</summary>
+          <p>重点看 Android 版本（需 6.0+）、真实可用 RAM，以及是否允许安装 APK 与蓝牙数据传输。</p>
+        </details>
+        <details>
+          <summary>马来西亚常见的安卓车机（如 Perodua Myvi 后装机）能用吗？</summary>
+          <p>BT CarAuto 本身就在马来西亚的 Perodua Myvi 后装 Quad-Core T3 Android 8.1 车机（982.8 MB 内存）上实测；不同品牌固件略有差异，配对后请运行内置「双端传图测试」。</p>
+        </details>
+        <details>
+          <summary>什么情况才真的值得花钱换新安卓车机？</summary>
+          <p>硬件老化（触控/音频/倒车故障）、封闭系统无法装 APK，或明确需要原生无线 AA/CarPlay 和独立 4G 流量卡时，就值得换新硬件。</p>
+        </details>
+      </section>
+    </div>
+  </article>
+</main>
+
+<footer class="article-footer">
+  <span>BT CarAuto &nbsp; · &nbsp; v4.8.3</span>
+  <nav>
+    <a href="../zh.html">中文首页</a>
+    <a href="../">English Home</a>
+    <a href="1gb-ram-android-head-unit-zh.html">1GB 老车机攻略</a>
+    <a href="bluetooth-album-art-android-head-unit-zh.html">专辑封面教程</a>
+    <a href="android-auto-disconnecting-bluetooth-zh.html">告别断线指南</a>
+    <a href="free-android-auto-alternatives-zh.html">替代方案对比</a>
+    <a href="android-head-unit-without-wifi-zh.html">免热点指南</a>
+    <a href="bt-carauto-vs-android-auto-zh.html">vs Android Auto</a>
+    <a href="android-player-upgrade-guide.html">English version</a>
+  </nav>
+</footer>
+</body></html>
