@@ -1,15 +1,15 @@
 <!doctype html>
 <html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>不用开热点怎么日常用安卓车机（免 WiFi 蓝牙方案）| BT CarAuto</title>
-<meta name="description" content="不想每次开车都开手机热点发热掉电？看看安卓车机不用 WiFi 时哪些功能可以离线或走蓝牙——用 BT CarAuto 实现免热点专辑封面、切歌与 Google Maps/Waze 转向提示，以及什么时候才需要开 WiFi。">
+<title>不开手机热点，安卓车机还能听歌、看导航吗？ | BT CarAuto</title>
+<meta name="description" content="从一次整整一分钟的热点超时，分清手机流量、蓝牙转向提示与完整地图投屏各自需要什么。">
 <link rel="canonical" href="https://jarsin918.github.io/BT-CarAuto/guides/android-head-unit-without-wifi-zh.html">
 <link rel="alternate" hreflang="en" href="https://jarsin918.github.io/BT-CarAuto/guides/android-head-unit-without-wifi.html">
 <link rel="alternate" hreflang="zh-Hans" href="https://jarsin918.github.io/BT-CarAuto/guides/android-head-unit-without-wifi-zh.html">
 <link rel="alternate" hreflang="x-default" href="https://jarsin918.github.io/BT-CarAuto/guides/android-head-unit-without-wifi.html">
 <meta property="og:site_name" content="BT CarAuto">
 <meta property="og:type" content="article">
-<meta property="og:title" content="不用开热点怎么日常用安卓车机（免 WiFi 蓝牙方案）">
-<meta property="og:description" content="不用每天开热点、也不用给车机插流量卡，日常靠蓝牙就能同步专辑封面、控制播放与导航转向提示。">
+<meta property="og:title" content="不开手机热点，安卓车机还能听歌、看导航吗？">
+<meta property="og:description" content="从一次整整一分钟的热点超时，分清手机流量、蓝牙转向提示与完整地图投屏各自需要什么。">
 <meta property="og:url" content="https://jarsin918.github.io/BT-CarAuto/guides/android-head-unit-without-wifi-zh.html">
 <meta property="og:image" content="https://jarsin918.github.io/BT-CarAuto/photos/art-amei.webp">
 <meta property="article:published_time" content="2026-12-30">
@@ -21,13 +21,25 @@
     {
       "@type": "TechArticle",
       "@id": "https://jarsin918.github.io/BT-CarAuto/guides/android-head-unit-without-wifi-zh.html#article",
-      "headline": "不用开热点怎么日常用安卓车机（免 WiFi 蓝牙方案）",
-      "description": "不想每次开车都开手机热点发热掉电？看看安卓车机不用 WiFi 时哪些功能可以离线或走蓝牙——用 BT CarAuto 实现免热点专辑封面、切歌与 Google Maps/Waze 转向提示，以及什么时候才需要开 WiFi。",
+      "headline": "不开手机热点，安卓车机还能听歌、看导航吗？",
+      "description": "从一次整整一分钟的热点超时，分清手机流量、蓝牙转向提示与完整地图投屏各自需要什么。",
       "inLanguage": "zh-Hans",
       "datePublished": "2026-12-30",
       "dateModified": "2026-12-30",
-      "author": {"@type": "Person", "name": "jarsin918", "url": "https://github.com/jarsin918"},
-      "publisher": {"@type": "Organization", "name": "BT CarAuto", "url": "https://jarsin918.github.io/BT-CarAuto/zh.html", "logo": {"@type": "ImageObject", "url": "https://jarsin918.github.io/BT-CarAuto/logo.webp"}},
+      "author": {
+        "@type": "Person",
+        "name": "jarsin918",
+        "url": "https://github.com/jarsin918"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "BT CarAuto",
+        "url": "https://jarsin918.github.io/BT-CarAuto/zh.html",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://jarsin918.github.io/BT-CarAuto/logo.webp"
+        }
+      },
       "mainEntityOfPage": "https://jarsin918.github.io/BT-CarAuto/guides/android-head-unit-without-wifi-zh.html",
       "image": [
         "https://jarsin918.github.io/BT-CarAuto/photos/art-amei.webp",
@@ -36,29 +48,79 @@
         "https://jarsin918.github.io/BT-CarAuto/photos/art-dock-nav.webp",
         "https://jarsin918.github.io/BT-CarAuto/photos/covers.webp"
       ],
-      "about": {"@type": "SoftwareApplication", "@id": "https://jarsin918.github.io/BT-CarAuto/zh.html#app", "name": "BT CarAuto", "url": "https://jarsin918.github.io/BT-CarAuto/zh.html", "operatingSystem": "Android 6.0+", "applicationCategory": "MultimediaApplication", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}
+      "about": {
+        "@type": "SoftwareApplication",
+        "@id": "https://jarsin918.github.io/BT-CarAuto/zh.html#app",
+        "name": "BT CarAuto",
+        "url": "https://jarsin918.github.io/BT-CarAuto/zh.html",
+        "operatingSystem": "Android 6.0+",
+        "applicationCategory": "MultimediaApplication",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      }
     },
     {
       "@type": "BreadcrumbList",
       "itemListElement": [
-        {"@type": "ListItem", "position": 1, "name": "BT CarAuto", "item": "https://jarsin918.github.io/BT-CarAuto/zh.html"},
-        {"@type": "ListItem", "position": 2, "name": "不用开热点怎么日常用安卓车机", "item": "https://jarsin918.github.io/BT-CarAuto/guides/android-head-unit-without-wifi-zh.html"}
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "BT CarAuto",
+          "item": "https://jarsin918.github.io/BT-CarAuto/zh.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "不开手机热点，安卓车机还能听歌、看导航吗？",
+          "item": "https://jarsin918.github.io/BT-CarAuto/guides/android-head-unit-without-wifi-zh.html"
+        }
       ]
     },
     {
       "@type": "FAQPage",
       "mainEntity": [
-        {"@type": "Question", "name": "不用开手机热点，可以每天正常用安卓车机吗？", "acceptedAnswer": {"@type": "Answer", "text": "可以。让在线听歌和导航继续用手机自己的流量运行，在兼容的安卓车机上装好 BT CarAuto，日常关闭车机 WiFi 和手机热点，依然可以通过蓝牙同步专辑封面、播放控制和 Google Maps / Waze 转向提示。"}},
-        {"@type": "Question", "name": "车机没连网，也能显示 Google Maps 转向提示吗？", "acceptedAnswer": {"@type": "Answer", "text": "可以。手机负责 GPS 和实时路况，BT CarAuto 读取导航通知并只把转向箭头、距离、路名和到达时间通过蓝牙发送给车机。"}},
-        {"@type": "Question", "name": "哪些功能仍然需要 WiFi 或热点？", "acceptedAnswer": {"@type": "Answer", "text": "直接在车机上刷实时在线地图、在车机端下载/更新应用，以及无线投屏（查看手机完整地图或停车看视频）仍需要连接 WiFi 或热点。"}},
-        {"@type": "Question", "name": "为什么不建议每天开车都长期开热点？", "acceptedAnswer": {"@type": "Answer", "text": "手机持续发射热点同时跑导航和音乐，很容易发热、掉电飞快；而且老旧安卓车机连接热点时也经常出现等待超时或自动重连失败。"}}
+        {
+          "@type": "Question",
+          "name": "不用开手机热点，可以每天正常用安卓车机吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以。音乐和导航在手机运行，兼容车机通过蓝牙同步。在线服务仍可能用手机流量。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "车机没连网，也能显示 Google Maps 转向提示吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "车机不必单独联网。手机需要正常导航，并提供 BT CarAuto 可读取的转向通知。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "哪些功能仍然需要 WiFi 或热点？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "完整无线投屏需要可互通的 Wi-Fi 或热点。直接装在车机上的在线应用也要有自己的网络连接。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "所有安卓车机都能用吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不一定。能安装 APK 和允许应用通过蓝牙收数据，两项都要检查。"
+          }
+        }
       ]
     }
   ]
 }</script>
 <link rel="icon" href="../logo.webp">
 <link rel="stylesheet" href="../style.css?v=geo3">
-<link rel="stylesheet" href="article.css?v=1">
+<link rel="stylesheet" href="article.css?v=2">
 </head>
 <body>
 <header>
@@ -78,155 +140,80 @@
   <article>
     <header class="article-hero" style="display:block;height:auto;min-height:0">
       <div class="eyebrow"><i></i> 免热点指南 &nbsp; / &nbsp; 蓝牙优先</div>
-      <h1>不用开热点怎么日常用安卓车机（免 WiFi 蓝牙方案）</h1>
+      <h1>不开手机热点，安卓车机还能听歌、看导航吗？</h1>
       <div class="article-meta">
         <span>作者：jarsin918（开发者）</span>
         <span>更新于 2026-12-30</span>
-        <span>日常免热点 · 减少手机发热掉电</span>
-      </div>
-      <p class="article-lead">不少安卓车机一断网就像半废——听歌没封面、导航没路况，逼得车主每次上车都得掏手机开热点，大热天跑一趟手机又烫又掉电。这篇文章整理出<strong>不用开热点</strong>也能顺手用安卓车机的完整方案。</p>
-
-      <aside class="tldr" aria-label="核心结论">
-        <div class="tldr-label">结论先行（TL;DR）</div>
-        <p>让 Spotify、YouTube Music、Google Maps 或 Waze 继续跑在手机上（用手机自己的流量），<strong>车机 WiFi 和手机热点日常保持关闭</strong>。在兼容的安卓车机（Android 6.0+）安装免费的 <a class="inline" href="../zh.html">BT CarAuto</a>，通过<strong>蓝牙</strong>就能同步<strong>专辑封面、播放控制与转向提示</strong>；只有偶尔需要无线投屏看全图或更新软件时，再临时开 WiFi。</p>
-      </aside>
-
+        <span>BT CarAuto · 05</span></div>
+      <p class="article-lead">19:22:10，热点已开。19:23:10，等待超时。</p>
+      <p class="article-lead">如果你上车只想接着听昨天那首歌，一分钟够长了。翻回 12 月 22 日的日志，有个细节很容易看漏。那次是车机开的热点，等手机加入。把开热点的工作反过来交给车机，我还是得等。</p>
+      <aside class="tldr"><div class="tldr-label">先看这一点</div><p>我把在线听歌和算路线留给手机。车机通过蓝牙收封面和下一步转向。手机仍可能用流量，车机不用跟着上网。</p></aside>
       <figure class="hero-figure">
-        <img src="../photos/art-amei.webp" width="1400" height="1050" alt="BT CarAuto 在关闭 WiFi 与热点的安卓车机上显示暖金色专辑封面与波浪进度条">
-        <figcaption>车机 WiFi 与手机热点全程关闭：纯蓝牙同步的专辑封面、动态背景色与实时进度条。</figcaption>
+        <img src="../photos/art-amei.webp" width="1400" height="1050" alt="车里播放音乐时，我想留下的是封面和按键。">
+        <figcaption>车里播放音乐时，我想留下的是封面和按键。</figcaption>
       </figure>
+      <nav class="toc"><strong>本文目录</strong><ol><li><a href="#start">那一分钟，究竟在等谁？</a></li>
+<li><a href="#test">把热点关掉，分三步试</a></li>
+<li><a href="#compare">免热点和完全离线，差在哪里？</a></li>
+<li><a href="#decide">哪一环出了问题？</a></li>
+<li><a href="#download">想试 BT CarAuto？</a></li>
+<li><a href="#faq">常见问题</a></li></ol></nav>
     </header>
-
     <div class="article-body">
-      <section>
-        <h2>1. 为什么日常开热点用久了很烦？</h2>
-        <p>在马来西亚等全年偏热的环境里，每天上下班都开手机热点给车机供电供网，有三个避不开的麻烦：</p>
-        <ul>
-          <li><strong>发热与掉电快：</strong>手机一边开热点发射 WiFi，一边跑 GPS 导航和在线听歌，电量掉得肉眼可见，放在中控晒到太阳更烫。</li>
-          <li><strong>自动重连不稳定：</strong>老款 Android 8.1 车机连热点经常转圈等待超过一分钟甚至超时失败。</li>
-          <li><strong>后台偷跑流量：</strong>车机连上热点后可能自动触发系统同步或应用更新，白白消耗手机流量。</li>
-        </ul>
-
+        <section id="start"><h2>那一分钟，究竟在等谁？</h2>
         <figure class="compact">
-          <img src="../photos/story-hardware-log.webp" width="1200" height="711" loading="lazy" alt="Quad-Core T3 Android 8.1 车机实测日志显示热点等待超过一分钟超时">
-          <figcaption>实测 Quad-Core T3（Android 8.1）车机日志：依赖热点的连接动辄等待超过一分钟仍未接入。</figcaption>
+          <img src="../photos/story-hardware-log.webp" width="1200" height="711" loading="lazy" alt="车机创建热点后，等待另一端加入。这次测试在一分钟后超时。">
+          <figcaption>车机创建热点后，等待另一端加入。这次测试在一分钟后超时。</figcaption>
         </figure>
-      </section>
-
-      <section>
-        <h2>2. 不用 WiFi 能干什么？哪些功能才需要 WiFi？</h2>
-        <div class="table-wrap">
-          <table>
-            <thead>
-              <tr>
-                <th>日常功能</th>
-                <th>车机没 WiFi 能用吗？</th>
-                <th>实现方式</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td><strong>在线听歌与歌单</strong></td>
-                <td><strong>可以</strong></td>
-                <td>手机用自己的流量播歌，声音走蓝牙 A2DP。</td>
-              </tr>
-              <tr>
-                <td><strong>专辑封面、歌名与动态背景</strong></td>
-                <td><strong>可以（BT CarAuto）</strong></td>
-                <td>手机压缩成约 22 KB JPEG 走蓝牙数据通道直传，免热点。</td>
-              </tr>
-              <tr>
-                <td><strong>播放 / 暂停 / 切歌控制</strong></td>
-                <td><strong>可以</strong></td>
-                <td>车机控制指令经蓝牙传回手机播放器。</td>
-              </tr>
-              <tr>
-                <td><strong>Google Maps / Waze 转向提示与 ETA</strong></td>
-                <td><strong>可以（BT CarAuto）</strong></td>
-                <td>手机算路线和路况，只把箭头、距离、路名和到达时间经蓝牙发到车机。</td>
-              </tr>
-              <tr>
-                <td><strong>FM 收音机、U 盘本地歌、倒车影像</strong></td>
-                <td><strong>可以</strong></td>
-                <td>车机本地原生功能，完全不依赖网络。</td>
-              </tr>
-              <tr>
-                <td><strong>车机大屏完整实时地图</strong></td>
-                <td>需 WiFi（或离线地图）</td>
-                <td>偶尔需要时开无线投屏（同 WiFi/热点），或在家用 WiFi 提前下好离线地图包。</td>
-              </tr>
-              <tr>
-                <td><strong>车机安装/更新软件与停车看视频</strong></td>
-                <td>需 WiFi</td>
-                <td>连家里 WiFi 或临时热点时再操作。</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-      </section>
-
-      <section>
-        <h2>3. 让蓝牙承担每天的封面与导航提示</h2>
-        <p>装好 <a class="inline" href="../zh.html">BT CarAuto</a> 后，所有联网工作都留在手机原本的 4G/5G 上完成——不用再办第二张流量卡，也不用折腾热点开关自动化，更不用花钱买无线盒子。</p>
-
-        <div class="fig-grid">
-          <figure class="compact">
-            <img src="../photos/story-spp-debug.webp" width="1200" height="313" loading="lazy" alt="实测日志确认蓝牙 SPP 免 WiFi 传输 500px 22138 字节封面">
-            <figcaption>实测日志：全程关着 WiFi，蓝牙 SPP 正常收图（<strong>500 px / 22,138 字节</strong>）。</figcaption>
+        <p>日志只记录了这次等待。它没有量过手机耗了多少电，也不能说明每次连接都这么慢。我能确定的是，只要显示一张封面还得等两边连进同一个网络，这一步就可能卡在歌开始之前。</p>
+        <figure class="compact">
+            <img src="../photos/story-spp-debug.webp" width="1200" height="313" loading="lazy" alt="另一次测试中，蓝牙传输记录里有一张 500 像素、22,138 字节的封面。">
+            <figcaption>另一次测试中，蓝牙传输记录里有一张 500 像素、22,138 字节的封面。</figcaption>
           </figure>
-          <figure>
-            <img src="../photos/art-dock-nav.webp" width="1400" height="1050" loading="lazy" alt="BT CarAuto 底栏显示封面与 Google Maps 250 米向左转蓝牙提示">
-            <figcaption>Google Maps 转向提示（<code>250 米 向左转</code>）也能和专辑封面一起走蓝牙同步。</figcaption>
-          </figure>
-        </div>
-
+        <p>一张封面可以单独传。那一句「前面 250 米左转」呢？</p>
+        </section>
+        <section id="test"><h2>把热点关掉，分三步试</h2>
+        <ol>
+        <li>先播一首已经下载的歌。确认车里有声音，再切歌看封面。这样可以先把手机信号好坏排除掉。</li>
+        <li>再用手机流量播一首在线歌曲。能播，说明音乐应用能联网。手机给自己上网，不必同时给车机开热点。</li>
+        <li>停车时在手机开始导航，看看通知里有没有下一步转向，再对照车机底栏。</li>
+        </ol>
         <figure>
-          <img src="../photos/covers.webp" width="1504" height="1128" loading="lazy" alt="BT CarAuto 三张专辑封面画廊蓝牙免热点实拍">
-          <figcaption>三张专辑封面画廊实拍：不用热点，也不用给车机插 SIM 卡。</figcaption>
+            <img src="../photos/art-dock-nav.webp" width="1400" height="1050" loading="lazy" alt="《半糖主义》下面那一小行，写的是「250 米 向左转」。">
+            <figcaption>《半糖主义》下面那一小行，写的是「250 米 向左转」。</figcaption>
+          </figure>
+        </section>
+        <section id="compare"><h2>免热点和完全离线，差在哪里？</h2>
+        <div class="table-wrap"><table>
+        <tr><th>你要做的事</th><th>手机需要什么</th><th>车机需要什么</th></tr>
+        <tr><td>听已下载的歌</td><td>播放器允许离线播放</td><td>蓝牙音频</td></tr>
+        <tr><td>听在线歌曲</td><td>可用网络和音乐服务</td><td>蓝牙音频，封面另需蓝牙数据</td></tr>
+        <tr><td>看转向提示</td><td>导航应用正在给出提示，实时路况通常需联网</td><td>蓝牙数据</td></tr>
+        <tr><td>看整个手机地图画面</td><td>地图应用可用，允许投屏</td><td>与手机连到互通的 Wi-Fi 或热点</td></tr>
+        </table></div>
+        </section>
+        <section id="decide"><h2>哪一环出了问题？</h2>
+        <p>如果下载的歌能播，在线的歌却不行，先查手机网络。歌有声音却没图，先看通知和传图测试。封面正常、导航空白，就检查手机有没有发出转向通知。每次只改一项，才知道下次该从哪里查。</p>
+        <figure>
+          <img src="../photos/covers.webp" width="1504" height="1128" loading="lazy" alt="三张封面并排。是否能预览下一首，取决于手机播放器分享的内容。">
+          <figcaption>三张封面并排。是否能预览下一首，取决于手机播放器分享的内容。</figcaption>
         </figure>
-      </section>
-
-      <section>
-        <h2>4. 给老安卓车机的额外离线小技巧</h2>
-        <ul>
-          <li><strong>提前下载离线地图：</strong>如果车机里装了备用导航，可以在家连 WiFi 下好常跑城市的离线地图包。</li>
-          <li><strong>关掉无用自动更新：</strong>在 1–2 GB 老车机上关闭应用商店自动更新，既省内存又少发热。</li>
-          <li><strong>把 WiFi 留给无线投屏：</strong>真想看完整地图或停车看视频时再临时连接投屏，用完就关，手机省电得多。</li>
-        </ul>
-      </section>
-
-      <section>
-        <div class="cta-box">
-          <div class="eyebrow">免费下载 &nbsp; / &nbsp; 蓝牙优先</div>
-          <h2>明天开车，把热点关掉试试</h2>
-          <p>下载同版本的手机端与车机端 APK（v4.8.3），蓝牙配对并开启手机端通知访问，运行双端传图测试即可。</p>
-          <div class="cta-actions">
+        <p>我现在给热点留了一个很明确的用途。停车后想把整张地图放到大屏上，再去连它。只想听下一首，就按下一首。</p>
+        <div class="callout"><p>先确认手机和车机都是 Android 6.0 或以上，允许安装 APK。蓝牙听歌正常还要再试传图，部分车机不允许第三方应用传输数据。</p></div>
+        </section>
+        <section id="download"><h2>想试 BT CarAuto？</h2>
+        <div class="cta-box"><p>停车后，手机装 Phone，车机装同版本的 Car。蓝牙配对后在手机授权通知访问，再运行双端传图测试。</p><div class="cta-actions">
             <a class="cta" href="../zh.html#download">下载两个 APK ↓</a>
             <a class="cta-secondary" href="bluetooth-album-art-android-head-unit-zh.html">免热点封面教程</a>
             <a class="cta-secondary" href="bt-carauto-vs-android-auto-zh.html">BT CarAuto vs Android Auto</a>
-          </div>
-        </div>
-      </section>
-
-      <section id="faq" class="article-faq">
-        <h2>常见问题</h2>
-        <details>
-          <summary>不用开手机热点，可以每天正常用安卓车机吗？</summary>
-          <p>可以。听歌与导航留在手机上用手机流量，兼容安卓车机装好 BT CarAuto 后关闭 WiFi 和热点，照样可以通过蓝牙看封面、切歌和看转向提示。</p>
-        </details>
-        <details>
-          <summary>车机没连网，也能显示 Google Maps 转向提示吗？</summary>
-          <p>可以。GPS 与路况由手机完成，BT CarAuto 只把箭头、距离、路名和到达时间经蓝牙发给车机。</p>
-        </details>
-        <details>
-          <summary>哪些功能仍然需要 WiFi 或热点？</summary>
-          <p>车机端直接刷实时在线地图、下载更新 App，以及无线投屏（看手机全图或停车看视频）仍需 WiFi 或热点。</p>
-        </details>
-        <details>
-          <summary>所有安卓车机都能用吗？</summary>
-          <p>需要双端 Android 6.0+ 且允许安装 APK，同时车机固件允许第三方蓝牙数据传输。配对后运行内置「双端传图测试」即可确认。</p>
-        </details>
-      </section>
+          </div></div>
+        </section>
+        <section id="faq" class="article-faq"><h2>常见问题</h2>
+        <details><summary>不用开手机热点，可以每天正常用安卓车机吗？</summary><p>可以。音乐和导航在手机运行，兼容车机通过蓝牙同步。在线服务仍可能用手机流量。</p></details>
+        <details><summary>车机没连网，也能显示 Google Maps 转向提示吗？</summary><p>车机不必单独联网。手机需要正常导航，并提供 BT CarAuto 可读取的转向通知。</p></details>
+        <details><summary>哪些功能仍然需要 WiFi 或热点？</summary><p>完整无线投屏需要可互通的 Wi-Fi 或热点。直接装在车机上的在线应用也要有自己的网络连接。</p></details>
+        <details><summary>所有安卓车机都能用吗？</summary><p>不一定。能安装 APK 和允许应用通过蓝牙收数据，两项都要检查。</p></details>
+        </section>
     </div>
   </article>
 </main>
