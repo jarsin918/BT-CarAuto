@@ -3,7 +3,7 @@
 </p>
 <h1 align="center">BT CarAuto</h1>
 
-[English](README.md) · **简体中文**　|　[官网](https://jarsin918.github.io/BT-CarAuto/) · [实车图集](https://jarsin918.github.io/BT-CarAuto/#photos) · [反馈问题](https://github.com/jarsin918/BT-CarAuto/issues) · [▶ 观看中文介绍视频 · 1:36](https://jarsin918.github.io/BT-CarAuto/?lang=zh#video) · [FAQ](#faq) · [☕ 请我喝杯咖啡](#coffee)
+[English](README.md) · **简体中文**　|　[官网](https://jarsin918.github.io/BT-CarAuto/) · [实车图集](https://jarsin918.github.io/BT-CarAuto/#photos) · [反馈问题](https://github.com/jarsin918/BT-CarAuto/issues) · [▶ 观看中文介绍视频 · 1:38](https://jarsin918.github.io/BT-CarAuto/?lang=zh#video) · [FAQ](#faq) · [☕ 请我喝杯咖啡](#coffee)
 
 **同一首歌，换个车内氛围。** 照常用手机连蓝牙听歌，让车机显示大幅专辑封面、跟着音乐变换的背景色和播放进度。你可以在车机上切歌、暂停，还能在封面旁看到下一步转向。**车机无需支持 Android Auto。**
 
@@ -18,9 +18,9 @@
 
 也可以打开[发布页](https://github.com/jarsin918/BT-CarAuto/releases/tag/v4.8.3)，在 **Assets** 中下载文件名带 **Phone** 和 **Car** 的两个 APK。**Source code** 是网站文件，**SHA256SUMS.txt** 用于校验安装包，两者都无需安装。
 
-## [▶ 观看中文介绍视频 · 1:36](https://jarsin918.github.io/BT-CarAuto/?lang=zh#video)
+## [▶ 观看中文介绍视频 · 1:38](https://jarsin918.github.io/BT-CarAuto/?lang=zh#video)
 
-[<img src="videos/intro-zh.jpg" width="220" alt="观看中文介绍视频 · 1:36">](https://jarsin918.github.io/BT-CarAuto/?lang=zh#video)
+[<img src="videos/intro-zh.jpg" width="220" alt="观看中文介绍视频 · 1:38">](https://jarsin918.github.io/BT-CarAuto/?lang=zh#video)
 
 [English](https://jarsin918.github.io/BT-CarAuto/#video) · [简体中文](https://jarsin918.github.io/BT-CarAuto/?lang=zh#video)
 

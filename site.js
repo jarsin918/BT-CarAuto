@@ -13,10 +13,10 @@ const versions = document.querySelectorAll('[data-video]');
 function selectIntro(code) {
   versions.forEach(button => button.setAttribute('aria-pressed', button.dataset.video === code));
   const src = 'videos/intro-' + code;
-  if (intro.getAttribute('src') === src + '.mp4') return;
+  if (intro.getAttribute('src') === src + '.mp4?v=2') return;
   intro.pause();
   intro.poster = src + '.jpg';
-  intro.src = src + '.mp4';
+  intro.src = src + '.mp4?v=2';
   intro.setAttribute('aria-label', code === 'zh' ? 'BT CarAuto 中文介绍' : 'BT CarAuto intro in English');
   document.querySelector('#video a').href = intro.src;
 }
