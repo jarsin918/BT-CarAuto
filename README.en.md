@@ -7,4 +7,4 @@
 
 The English guide is now on the [repository homepage](README.md).
 
-[Download both APKs](README.md#download-both-apks-one-for-each-device) · [▶ English video](https://jarsin918.github.io/BT-CarAuto/#video) · [中文视频](https://jarsin918.github.io/BT-CarAuto/?lang=zh#video) · [FAQ](README.md#faq) · [☕ Buy me a coffee](README.md#coffee)
+[Download both APKs](README.md#download-both-apks-one-for-each-device) · [▶ English video](https://jarsin918.github.io/BT-CarAuto/#video) · [中文视频](https://jarsin918.github.io/BT-CarAuto/zh.html#video) · [FAQ](README.md#faq) · [☕ Buy me a coffee](README.md#coffee)

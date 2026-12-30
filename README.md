@@ -22,7 +22,7 @@ You can also open the [release page](https://github.com/jarsin918/BT-CarAuto/rel
 
 [<img src="videos/intro-en.jpg" width="220" alt="Watch the English intro · 1:40">](https://jarsin918.github.io/BT-CarAuto/#video)
 
-[English](https://jarsin918.github.io/BT-CarAuto/#video) · [简体中文](https://jarsin918.github.io/BT-CarAuto/?lang=zh#video)
+[English](https://jarsin918.github.io/BT-CarAuto/#video) · [简体中文](https://jarsin918.github.io/BT-CarAuto/zh.html#video)
 
 ## Same car, same screen
 

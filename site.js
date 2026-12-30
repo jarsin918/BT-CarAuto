@@ -1,12 +1,15 @@
 const lang = document.querySelector('#lang');
-const labels = document.querySelectorAll('[data-zh]');
-labels.forEach(el => el.dataset.en = el.textContent);
-function render(en) {
-  selectIntro(en ? "en" : "zh");
-  document.documentElement.lang = en ? 'en' : 'zh-Hans';
-  labels.forEach(el => el.textContent = en ? el.dataset.en : el.dataset.zh);
-  lang.textContent = en ? '简体中文' : 'English';
+// Preserve links shared before the standalone Chinese page was added.
+const address = new URL(location.href);
+if (address.searchParams.get('lang') === 'zh' && document.documentElement.lang === 'en') {
+  address.searchParams.delete('lang');
+  location.replace('zh.html' + address.search + address.hash);
 }
+function updateLanguageLink() {
+  lang.hash = location.hash;
+}
+updateLanguageLink();
+window.addEventListener('hashchange', updateLanguageLink);
 
 const intro = document.querySelector('#video video');
 const versions = document.querySelectorAll('[data-video]');
@@ -21,8 +24,6 @@ function selectIntro(code) {
   document.querySelector('#video a').href = intro.src;
 }
 versions.forEach(button => button.onclick = () => selectIntro(button.dataset.video));
-if (new URLSearchParams(location.search).get('lang') === 'zh') render(false);
-lang.onclick = () => render(document.documentElement.lang !== 'en');
 const tabs = document.querySelectorAll('.tabs button');
 tabs.forEach((button,index) => button.onclick = () => {
   document.querySelector('#heroPhoto').hidden = index !== 0;
