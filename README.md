@@ -1,13 +1,72 @@
 # BT CarAuto
 
-[Website · 官网](https://jarsin918.github.io/BT-CarAuto/)  /  [Download · 下载](https://github.com/jarsin918/BT-CarAuto/releases/latest)  /  [Issues · 问题反馈](https://github.com/jarsin918/BT-CarAuto/issues)
+**简体中文** · [English](README.en.md)　|　[官网](https://jarsin918.github.io/BT-CarAuto/) · [实车图集](https://jarsin918.github.io/BT-CarAuto/#photos) · [反馈问题](https://github.com/jarsin918/BT-CarAuto/issues)
 
-BT CarAuto pairs an Android phone with an Android head unit for media controls, navigation prompts and dashboard customization. Android 6.0 or newer is required on both devices. Support varies by firmware.
+**同一首歌，换个车内氛围。** 照常用手机连蓝牙听歌，让车机显示大幅专辑封面、跟着音乐变换的背景色和播放进度。你可以在车机上切歌、暂停，还能在封面旁看到下一步转向。**车机无需支持 Android Auto。**
 
-手机和车机各安装对应的 APK。停车后完成蓝牙配对，并按向导授权。测试版与正式版签名不同，卸载旧版前请备份设置。请勿在公开反馈中附带位置、手机号、蓝牙地址或未脱敏的实车报告。
+## 下载两个 APK，手机和车机各装一个
 
-Install the Phone and Car APKs on their respective devices. Pair over Bluetooth while parked and follow the setup prompts. Back up your settings before removing a debug build. Please redact location and device information from public issues.
+**两个都要下载。** 两端请使用同一版本（v4.8.3）。只装一个，手机和车机就无法互相同步。
 
-This repository contains the website and release downloads. Application source is private. GitHub's “Source code” archives contain the website only.
+| 下载 | 装在哪里 | 负责什么 |
+| --- | --- | --- |
+| **[① 下载手机端 APK](https://github.com/jarsin918/BT-CarAuto/releases/download/v4.8.3/BT-CarAuto-Phone-4.8.3.apk)** | Android 手机 | 从手机音乐和导航应用获取歌曲信息、封面和转向提示，发送给车机 |
+| **[② 下载车机端 APK](https://github.com/jarsin918/BT-CarAuto/releases/download/v4.8.3/BT-CarAuto-Car-4.8.3.apk)** | Android 车机 | 显示封面、播放进度和导航提示，把播放控制指令传回手机 |
 
-[Third-party notices](NOTICE.txt)
+也可以打开[发布页](https://github.com/jarsin918/BT-CarAuto/releases/tag/v4.8.3)，在 **Assets** 中下载文件名带 **Phone** 和 **Car** 的两个 APK。**Source code** 是网站文件，**SHA256SUMS.txt** 用于校验安装包，两者都无需安装。
+
+## 同一辆车，同一块屏幕
+
+| 安装前 · 原车播放器 | 安装后 · BT CarAuto |
+| :---: | :---: |
+| ![原车播放器界面](photos/stock.webp) | ![三张专辑封面与蓝色背景](photos/covers.webp) |
+| **夜间大封面** | **导航与音乐分屏** |
+| ![夜间大封面和波浪进度条](photos/classic.webp) | ![左侧导航提示与右侧音乐封面](photos/directions.webp) |
+
+以上为开发者实车照片。[查看全部六种实拍效果](https://jarsin918.github.io/BT-CarAuto/#photos)，包括立体封面、霓虹边框和最近播放。
+
+## 已经能用蓝牙听歌，为什么还要装？
+
+蓝牙已经能把声音送到车里。BT CarAuto 把手机上的歌曲信息和导航提示也带到车机上。你可以继续用熟悉的音乐 App 和歌单，按自己的喜好换车机布局。
+
+| 你可能遇到的问题 | BT CarAuto 怎么解决 |
+| --- | --- |
+| 车机没有 Android Auto，或者找不到支持它的 USB 接口 | 在兼容的 Android 车机上直接安装车机端，通过蓝牙与手机配对。 |
+| 🔌 有线 Android Auto，USB 线一碰就断 | 日常听歌、切歌和查看转向提示都走蓝牙，线可以只用来充电。 |
+| 🐢 车机配置低，运行完整版音乐 App 很卡 | 手机运行音乐 App，车机负责显示和控制，无需在车机上再装一份播放器。 |
+| 🔥 长期开热点，手机发热又耗电 | 日常蓝牙同步无需热点或 Wi-Fi。在线听歌和导航可以继续用手机流量。 |
+| 💸 想无线连接，还得买盒子 | 兼容车机无需另购无线转接器、CarPlay Box 或 Android AI Box。 |
+
+## 我的车机能用吗？
+
+- **系统**　手机和车机均需 Android 6.0 或以上，并能安装 APK。无法安装 APK 的原厂屏幕不适用。
+- **内存**　车机日常蓝牙使用的最低配置为 1 GB RAM。流畅度受固件、后台应用和所选特效影响。
+- **蓝牙**　支持大多数向应用开放标准蓝牙串口（SPP/RFCOMM）的车机，以及兼容的 Topway GOC 机型。能播放蓝牙音乐，并不代表车机允许应用传输封面和导航数据。配对后可用应用内的**双端传图测试**确认。
+
+## 第一次连接
+
+1. 停好车，分别安装并打开手机端和车机端。
+2. 在系统蓝牙设置中配对手机和车机，再到 BT CarAuto 中选择已配对的设备。
+3. 跟随向导完成授权。在手机上允许通知访问，以便同步歌曲信息和导航提示。
+4. 在手机上播放一首歌，检查车机上的歌名和封面，再试试暂停、切歌。
+5. 在手机上启动 Google Maps 或 Waze 导航，查看车机是否显示下一步转向、距离和路名。
+
+## 常见问题
+
+**有声音，但没有封面怎么办？**
+
+先确认两端版本一致、应用已连接、手机已授权通知访问，再运行双端传图测试。如果传图成功，换一首在手机通知栏中有封面的歌曲再试。不同音乐 App 提供的歌曲信息可能不同。
+
+**蓝牙可以显示完整地图吗？**
+
+蓝牙同步的是转向提示。要显示手机上的完整地图，请使用无线投屏。两端需连接可互通的 Wi-Fi 或热点，并在手机上授权共享屏幕。手机需支持 H.264 编码，车机需支持 H.264 解码。使用车机端临时热点还需 Android 8.0 或以上及固件支持。
+
+**从测试版升级要注意什么？**
+
+v4.8.3 正式版更换了签名。如果无法覆盖安装，请先备份设置再卸载旧版，卸载会清除本地数据。根据[发布说明](https://github.com/jarsin918/BT-CarAuto/releases/tag/v4.8.3)，新签名安装包已完成校验，尚未重新实车验证。
+
+## 反馈与说明
+
+[提交问题](https://github.com/jarsin918/BT-CarAuto/issues)时，请注明手机和车机型号、Android 版本、两端 App 版本、复现步骤及传图测试结果。公开截图和日志请遮住位置、手机号、蓝牙地址等个人信息，请勿上传未经脱敏的实车报告。
+
+此仓库提供官网和安装包下载，应用源码未公开。 [第三方声明](NOTICE.txt)
