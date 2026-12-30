@@ -50,7 +50,7 @@ Bluetooth brings the sound into your car. BT CarAuto brings track details and di
 
 - **System** — Both devices need Android 6.0 or later and must allow APK installation. Factory screens that block APK installation are unsupported.
 - **Memory** — The minimum for everyday Bluetooth use is 1 GB of RAM on the head unit. Performance depends on firmware, background apps and visual effects.
-- **Bluetooth** — Most head units that expose standard Bluetooth serial connections (SPP/RFCOMM) to apps are supported, along with compatible Topway GOC models. Bluetooth audio can work even when the head unit blocks artwork and navigation data. Run the built-in **image transfer test** after pairing to check the data connection.
+- **Bluetooth** — BT CarAuto works with most Android head units that let apps send data over Bluetooth. Music can play even if artwork and directions can’t sync. After pairing, run the **image transfer test** in BT CarAuto to check the connection.
 
 ## First connection
 
