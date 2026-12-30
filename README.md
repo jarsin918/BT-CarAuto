@@ -3,7 +3,7 @@
 </p>
 <h1 align="center">BT CarAuto</h1>
 
-**English** · [简体中文](README.zh-CN.md)　|　[Website](https://jarsin918.github.io/BT-CarAuto/) · [In-car photos](https://jarsin918.github.io/BT-CarAuto/#photos) · [Report an issue](https://github.com/jarsin918/BT-CarAuto/issues) · [FAQ](#faq) · [☕ Buy me a coffee](#coffee)
+**English** · [简体中文](README.zh-CN.md)　|　[Website](https://jarsin918.github.io/BT-CarAuto/) · [In-car photos](https://jarsin918.github.io/BT-CarAuto/#photos) · [Report an issue](https://github.com/jarsin918/BT-CarAuto/issues) · [▶ Watch the English intro · 1:40](https://jarsin918.github.io/BT-CarAuto/#video) · [FAQ](#faq) · [☕ Buy me a coffee](#coffee)
 
 **Same playlist, a new mood.** Keep playing music from your phone over Bluetooth. Give your dash full-size album art, backgrounds that pick up the colors of each cover, and a live progress bar. Pause, skip tracks and see your next turn alongside the music. **Your head unit doesn’t need Android Auto.**
 
@@ -17,6 +17,12 @@
 | **[② Download Car APK](https://github.com/jarsin918/BT-CarAuto/releases/download/v4.8.3/BT-CarAuto-Car-4.8.3.apk)** | Android head unit | Displays artwork, playback progress and directions, and sends playback commands back to your phone. |
 
 You can also open the [release page](https://github.com/jarsin918/BT-CarAuto/releases/tag/v4.8.3) and download the **Phone** and **Car** APKs under **Assets**. The **Source code** archives contain the website. **SHA256SUMS.txt** contains file checksums. Neither is an installer.
+
+## [▶ Watch the English intro · 1:40](https://jarsin918.github.io/BT-CarAuto/#video)
+
+[<img src="videos/intro-en.jpg" width="220" alt="Watch the English intro · 1:40">](https://jarsin918.github.io/BT-CarAuto/#video)
+
+[English](https://jarsin918.github.io/BT-CarAuto/#video) · [简体中文](https://jarsin918.github.io/BT-CarAuto/?lang=zh#video)
 
 ## Same car, same screen
 

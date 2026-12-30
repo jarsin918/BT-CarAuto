@@ -2,11 +2,26 @@ const lang = document.querySelector('#lang');
 const labels = document.querySelectorAll('[data-zh]');
 labels.forEach(el => el.dataset.en = el.textContent);
 function render(en) {
+  selectIntro(en ? "en" : "zh");
   document.documentElement.lang = en ? 'en' : 'zh-Hans';
   labels.forEach(el => el.textContent = en ? el.dataset.en : el.dataset.zh);
   lang.textContent = en ? '简体中文' : 'English';
 }
 
+const intro = document.querySelector('#video video');
+const versions = document.querySelectorAll('[data-video]');
+function selectIntro(code) {
+  versions.forEach(button => button.setAttribute('aria-pressed', button.dataset.video === code));
+  const src = 'videos/intro-' + code;
+  if (intro.getAttribute('src') === src + '.mp4') return;
+  intro.pause();
+  intro.poster = src + '.jpg';
+  intro.src = src + '.mp4';
+  intro.setAttribute('aria-label', code === 'zh' ? 'BT CarAuto 中文介绍' : 'BT CarAuto intro in English');
+  document.querySelector('#video a').href = intro.src;
+}
+versions.forEach(button => button.onclick = () => selectIntro(button.dataset.video));
+if (new URLSearchParams(location.search).get('lang') === 'zh') render(false);
 lang.onclick = () => render(document.documentElement.lang !== 'en');
 const tabs = document.querySelectorAll('.tabs button');
 tabs.forEach((button,index) => button.onclick = () => {
