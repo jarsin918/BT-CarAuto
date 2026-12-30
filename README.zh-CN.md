@@ -1,4 +1,7 @@
-# BT CarAuto
+<p align="center">
+  <a href="https://jarsin918.github.io/BT-CarAuto/"><img src="logo.webp" width="156" height="156" alt="BT CarAuto"></a>
+</p>
+<h1 align="center">BT CarAuto</h1>
 
 [English](README.md) · **简体中文**　|　[官网](https://jarsin918.github.io/BT-CarAuto/) · [实车图集](https://jarsin918.github.io/BT-CarAuto/#photos) · [反馈问题](https://github.com/jarsin918/BT-CarAuto/issues) · [FAQ](#faq) · [☕ 请我喝杯咖啡](#coffee)
 

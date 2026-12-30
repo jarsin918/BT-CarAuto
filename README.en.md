@@ -1,4 +1,7 @@
-# BT CarAuto
+<p align="center">
+  <a href="https://jarsin918.github.io/BT-CarAuto/"><img src="logo.webp" width="156" height="156" alt="BT CarAuto"></a>
+</p>
+<h1 align="center">BT CarAuto</h1>
 
 [English](README.md) · [简体中文](README.zh-CN.md)
 
