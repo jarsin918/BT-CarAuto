@@ -1,6 +1,6 @@
 # BT CarAuto
 
-**简体中文** · [English](README.en.md)　|　[官网](https://jarsin918.github.io/BT-CarAuto/) · [实车图集](https://jarsin918.github.io/BT-CarAuto/#photos) · [反馈问题](https://github.com/jarsin918/BT-CarAuto/issues)
+**简体中文** · [English](README.en.md)　|　[官网](https://jarsin918.github.io/BT-CarAuto/) · [实车图集](https://jarsin918.github.io/BT-CarAuto/#photos) · [反馈问题](https://github.com/jarsin918/BT-CarAuto/issues) · [FAQ](#faq) · [☕ 请我喝杯咖啡](#coffee)
 
 **同一首歌，换个车内氛围。** 照常用手机连蓝牙听歌，让车机显示大幅专辑封面、跟着音乐变换的背景色和播放进度。你可以在车机上切歌、暂停，还能在封面旁看到下一步转向。**车机无需支持 Android Auto。**
 
@@ -51,19 +51,50 @@
 4. 在手机上播放一首歌，检查车机上的歌名和封面，再试试暂停、切歌。
 5. 在手机上启动 Google Maps 或 Waze 导航，查看车机是否显示下一步转向、距离和路名。
 
-## 常见问题
+<a id="faq"></a>
 
-**有声音，但没有封面怎么办？**
+## 常见问题与应用限制
 
-先确认两端版本一致、应用已连接、手机已授权通知访问，再运行双端传图测试。如果传图成功，换一首在手机通知栏中有封面的歌曲再试。不同音乐 App 提供的歌曲信息可能不同。
+**手机提示「受限设置」，无法开启通知访问？**
 
-**蓝牙可以显示完整地图吗？**
+通知访问可能涉及私人信息。仅在确认安装包来源并信任开发者后操作。部分 Android 13 及以上手机可进入「设置 → 应用 → BT CarAuto 手机端 → 右上角 ⋮ → 允许受限设置」，再回到向导开启通知访问。菜单因机型而异。 [Android 官方说明](https://support.google.com/android/answer/12623953)
 
-蓝牙同步的是转向提示。要显示手机上的完整地图，请使用无线投屏。两端需连接可互通的 Wi-Fi 或热点，并在手机上授权共享屏幕。手机需支持 H.264 编码，车机需支持 H.264 解码。使用车机端临时热点还需 Android 8.0 或以上及固件支持。
+**为什么锁屏后音乐还在播，车机却不更新？**
 
-**从测试版升级要注意什么？**
+解锁手机并打开 BT CarAuto。如果同步恢复，请检查手机端的电池和后台运行设置，确认系统没有暂停该应用。允许后台运行可能增加耗电。
+
+**为什么能听歌，却没有专辑封面？**
+
+蓝牙音频和封面传输使用不同的连接。先确认两端版本一致、应用已连接、手机已允许通知访问，再运行双端传图测试。若测试通过，换一首手机通知栏里有封面的歌试试。
+
+**所有音乐 App 都能显示下一首、拖动进度或切歌吗？**
+
+可用功能取决于播放器。部分应用只提供当前歌曲的信息，下一首可能显示问号。如果手机通知栏也无法切歌或拖动进度，车机上的相应操作可能同样受限。
+
+**蓝牙能显示完整地图吗？为什么有些视频投屏是黑屏？**
+
+蓝牙传送转向提示、距离和路名。显示完整地图需要两端连接可互通的 Wi-Fi 或热点，并在手机上授权共享屏幕。如果手机桌面能显示，只有某个视频黑屏，可能是该应用限制了屏幕共享。请停车后再测试视频。手机需支持 H.264 编码，车机需支持 H.264 解码。使用车机端临时热点还需 Android 8.0 或以上及固件支持。
+
+**只装一个 APK 可以同步吗？**
+
+需要两个。Phone 装在 Android 手机上，Car 装在 Android 车机上，版本要一致。车机需允许安装 APK，并向应用开放兼容的蓝牙数据连接。
+
+**从测试版升级，为什么提示无法安装？**
 
 v4.8.3 正式版更换了签名。如果无法覆盖安装，请先备份设置再卸载旧版，卸载会清除本地数据。根据[发布说明](https://github.com/jarsin918/BT-CarAuto/releases/tag/v4.8.3)，新签名安装包已完成校验，尚未重新实车验证。
+
+<a id="coffee"></a>
+
+## ☕ 请我喝杯咖啡
+
+如果 BT CarAuto 让你更享受开车听歌的时间，欢迎请我喝杯咖啡。支持完全自愿，不影响下载或使用。
+
+| [Wise · @jarsinn ↗](https://wise.com/pay/me/jarsinn) | Touch ’n Go · DuitNow QR |
+| :---: | :---: |
+| [<img src="support/wise.png" width="210" alt="Wise QR @jarsinn">](https://wise.com/pay/me/jarsinn) | [<img src="support/duitnow.png" width="210" alt="DuitNow QR NG JAR SIN">](support/duitnow.png) |
+| [打开 Wise](https://wise.com/pay/me/jarsinn) | NG JAR SIN |
+
+确认付款前请核对收款人。
 
 ## 反馈与说明
 
